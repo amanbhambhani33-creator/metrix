@@ -4,6 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "main": "server.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amanbhambhani33-creator/metrix-app.git"
+  },
   "scripts": {
     "dev": "tsx server.ts",
     "build": "NODE_ENV=production vite build",
