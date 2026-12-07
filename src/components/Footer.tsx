@@ -1,11 +1,13 @@
 import { Link } from 'react-router-dom';
-import { MessageCircle, ArrowUpRight } from 'lucide-react';
+import { MessageCircle, ArrowUpRight, Phone } from 'lucide-react';
 import {
   FOOTER_GROUPS,
   INDIAN_CITIES,
   WHATSAPP_NUMBER_DISPLAY,
   buildWhatsAppUrl,
 } from '../data/siteData';
+import { trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
+import BrandLogo from './BrandLogo';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -18,9 +20,10 @@ export default function Footer() {
           <div className="max-w-xl">
             <Link
               to="/"
-              className="font-heading text-2xl font-extrabold tracking-[-0.03em] text-white"
+              aria-label="Supreme Metrix Home"
+              className="inline-flex items-center"
             >
-              SUPREME <span className="text-[#A5E65A]">ADS</span>
+              <BrandLogo variant="dark" size="lg" />
             </Link>
             <p className="mt-3 font-heading text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
               TURN CLICKS INTO CUSTOMERS.
@@ -36,6 +39,7 @@ export default function Footer() {
               href={buildWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick('footer_cta')}
               className="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center gap-2.5 rounded-full bg-[#A5E65A] px-6 py-3 text-sm font-bold text-[#101D35] transition-colors hover:bg-[#95d64a] whitespace-nowrap"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
@@ -99,20 +103,42 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* Bottom Copyright */}
-        <div className="flex flex-col justify-between gap-4 pt-8 text-xs text-white/60 sm:flex-row sm:items-center">
-          <p>&copy; {currentYear} Supreme Ads. We know your customer.</p>
-          <p>
-            WhatsApp:{' '}
+        {/* Bottom Copyright + DPDP Legal Links */}
+        <div className="flex flex-col justify-between gap-4 pt-8 text-xs text-white/60 lg:flex-row lg:items-center">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <p>&copy; {currentYear} Supreme Metrix. We know your customer.</p>
+            <Link to="/privacy-policy" className="text-white/75 hover:text-[#A5E65A] hover:underline">
+              Privacy Policy
+            </Link>
+            <Link
+              to="/terms-and-conditions"
+              className="text-white/75 hover:text-[#A5E65A] hover:underline"
+            >
+              Terms &amp; Conditions
+            </Link>
+            <Link to="/cookie-policy" className="text-white/75 hover:text-[#A5E65A] hover:underline">
+              Cookie Policy
+            </Link>
+          </div>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <a
+              href="tel:+919667173693"
+              onClick={() => trackPhoneClick('footer')}
+              className="inline-flex items-center gap-1.5 text-white/90 hover:text-[#A5E65A] hover:underline"
+            >
+              <Phone className="h-3.5 w-3.5 text-[#A5E65A]" aria-hidden="true" />
+              <span>{WHATSAPP_NUMBER_DISPLAY}</span>
+            </a>
             <a
               href={buildWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick('footer_text_link')}
               className="text-white/90 underline-offset-4 hover:text-[#A5E65A] hover:underline"
             >
-              {WHATSAPP_NUMBER_DISPLAY}
+              WhatsApp Chat
             </a>
-          </p>
+          </div>
         </div>
       </div>
     </footer>

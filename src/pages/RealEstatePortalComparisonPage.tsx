@@ -46,9 +46,9 @@ const COMPARISON_ROWS = [
 
 const ARTICLE_FAQS = [
   {
-    question: 'Is Supreme Ads affiliated with 99acres or Magicbricks?',
+    question: 'Is Supreme Metrix affiliated with 99acres or Magicbricks?',
     answer:
-      'No. Supreme Ads is an independent digital marketing agency. We are not affiliated with, endorsed by, or partnered with 99acres, Magicbricks, or any third-party property portal, and we do not sell leads sourced from those portals.',
+      'No. Supreme Metrix is an independent digital marketing agency. We are not affiliated with, endorsed by, or partnered with 99acres, Magicbricks, or any third-party property portal, and we do not sell leads sourced from those portals.',
   },
   {
     question: 'When do property portals perform well compared to Facebook Ads?',
@@ -74,12 +74,12 @@ export default function RealEstatePortalComparisonPage() {
           'An independent comparison of property portals such as 99acres and Magicbricks versus Facebook and Instagram Meta Ads for real estate lead generation in India.',
         author: {
           '@type': 'Organization',
-          name: 'Supreme Ads',
+          name: 'Supreme Metrix',
           url: SITE_URL,
         },
         publisher: {
           '@type': 'Organization',
-          name: 'Supreme Ads',
+          name: 'Supreme Metrix',
           url: SITE_URL,
         },
         mainEntityOfPage: `${SITE_URL}/insights/property-portals-vs-facebook-instagram-ads`,
@@ -101,7 +101,7 @@ export default function RealEstatePortalComparisonPage() {
   return (
     <>
       <PageSEO
-        title="Property Portals vs Facebook & Instagram Ads for Real Estate | Supreme Ads"
+        title="Property Portals vs Facebook & Instagram Ads for Real Estate | Supreme Metrix"
         description="Neutral comparison of property portals (99acres, Magicbricks) vs Facebook & Instagram Meta Ads for real estate buyer enquiries, cost structure, and CRM site visits."
         path="/insights/property-portals-vs-facebook-instagram-ads"
         schema={schema}
@@ -149,7 +149,7 @@ export default function RealEstatePortalComparisonPage() {
                 <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#1838E8]" aria-hidden="true" />
                 <p>
                   <strong className="text-[#101D35]">Independent Comparison Note: </strong>
-                  Supreme Ads is an independent performance marketing agency and is not affiliated
+                  Supreme Metrix is an independent performance marketing agency and is not affiliated
                   with, endorsed by, or partnered with 99acres, Magicbricks, or any property portal.
                   We do not sell portal leads.
                 </p>
@@ -286,7 +286,7 @@ export default function RealEstatePortalComparisonPage() {
               </Link>
               <a
                 href={buildWhatsAppUrl(
-                  'Hello Supreme Ads, I read your Real Estate Property Portals vs Meta Ads guide and want to discuss a campaign.'
+                  'Hello Supreme Metrix, I read your Real Estate Property Portals vs Meta Ads guide and want to discuss a campaign.'
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

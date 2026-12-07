@@ -1,0 +1,20 @@
+<svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171C2E" />
+      <stop offset="100%" stop-color="#090C16" />
+    </linearGradient>
+    <linearGradient id="sm" x1="16" y1="92" x2="112" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6D28D9" />
+      <stop offset="30%" stop-color="#A82EE8" />
+      <stop offset="54%" stop-color="#F42E7B" />
+      <stop offset="78%" stop-color="#FF6A3D" />
+      <stop offset="100%" stop-color="#FFC700" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)" />
+  <path
+    d="M57.5 31.5C49.2 24.8 37.4 23.5 27.6 28.3C17.8 33.1 13.5 43.8 17.7 53.2C21.2 61.0 30.8 64.8 37.8 69.6C42.6 72.9 44.2 78.1 40.2 81.8C35.5 86.1 25.8 85.7 17.8 80.8C23.2 90.2 35.8 95.2 47.2 91.9C58.6 88.6 64.4 77.4 59.8 67.6C55.9 59.3 45.2 55.8 38.4 50.8C33.4 47.1 32.4 41.6 36.6 38.5C41.2 35.1 49.0 36.8 55.6 42.5L77.5 61.2L98.0 48.0V79.5L112.5 93.0V22.5L77.5 45.2L57.5 31.5Z"
+    fill="url(#sm)"
+  />
+</svg>

@@ -388,12 +388,52 @@ const WHY_STATEMENTS = [
   { num: '05', text: 'We improve based on campaign performance.', color: '#FFFFFF' },
 ];
 
+const METRIX_FLOW = [
+  {
+    letter: 'M',
+    word: 'Market',
+    color: '#7E3AF2',
+    summary: 'Map buyer corridors, seasonal demand, and real competitive positioning.',
+  },
+  {
+    letter: 'E',
+    word: 'Engage',
+    color: '#B832B6',
+    summary: 'Earn attention with scroll-stopping Reels, visuals, and clear buyer hooks.',
+  },
+  {
+    letter: 'T',
+    word: 'Target',
+    color: '#EC2E7B',
+    summary: 'Reach verified high-intent audiences with structured qualification.',
+  },
+  {
+    letter: 'R',
+    word: 'Retain',
+    color: '#FF6548',
+    summary: 'Route every enquiry into fast CRM stages and WhatsApp follow-up workflows.',
+  },
+  {
+    letter: 'I',
+    word: 'Influence',
+    color: '#FC8324',
+    summary: 'Reinforce buyer trust through social proof, landing clarity, and remarketing.',
+  },
+  {
+    letter: 'X',
+    word: 'eXpand',
+    color: '#FBB217',
+    summary: 'Scale winning creatives and sales pipelines across cities and product lines.',
+  },
+] as const;
+
 export default function HomePage() {
   const heroArtRef = useRef<HTMLDivElement>(null);
   const heroParallaxRef = useRef<HTMLDivElement>(null);
   const servicesSectionRef = useRef<HTMLDivElement>(null);
   const growthSectionRef = useRef<HTMLDivElement>(null);
   const growthStepsRef = useRef<HTMLDivElement>(null);
+  const metrixFlowRef = useRef<HTMLDivElement>(null);
   const manuallyClosedServicesRef = useRef<Set<number>>(new Set());
 
   const [heroLineOneDone, setHeroLineOneDone] = useState(false);
@@ -614,16 +654,47 @@ export default function HomePage() {
     return () => ctx.revert();
   }, []);
 
+  // Section 09 — M-E-T-R-I-X sequential flow reveal
+  useEffect(() => {
+    const flowEl = metrixFlowRef.current;
+    if (!flowEl) return;
+
+    const ctx = gsap.context(() => {
+      const nodes = gsap.utils.toArray<HTMLElement>('.metrix-flow-step');
+      if (nodes.length === 0) return;
+
+      gsap.set(nodes, { opacity: 0, y: 18, scale: 0.96 });
+
+      gsap.to(nodes, {
+        opacity: 1,
+        y: 0,
+        scale: 1,
+        duration: 0.45,
+        stagger: 0.14,
+        ease: 'power3.out',
+        clearProps: 'transform,opacity',
+        scrollTrigger: {
+          trigger: flowEl,
+          start: 'top 86%',
+          once: true,
+          invalidateOnRefresh: true,
+        },
+      });
+    }, flowEl);
+
+    return () => ctx.revert();
+  }, []);
+
   return (
     <>
       <PageSEO
-        title="Supreme Ads — Digital Marketing & Lead Generation Agency India"
+        title="Supreme Metrix — Digital Marketing & Lead Generation Agency India"
         description="Performance marketing and lead generation agency in India & Delhi NCR. Affordable Meta Ads, Facebook and Instagram advertising, real estate enquiries, websites, and CRM systems."
         path="/"
         schema={{
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: 'Supreme Ads — Digital Marketing & Lead Generation Agency India',
+          name: 'Supreme Metrix — Digital Marketing & Lead Generation Agency India',
           url: `${SITE_URL}/`,
           description:
             'Digital marketing agency in India and Delhi NCR offering Meta Ads management, affordable lead generation, real estate marketing, websites, and CRM sales systems.',
@@ -637,7 +708,7 @@ export default function HomePage() {
             {/* Left Bold Typographic Stack (Unchanged Copy & Visual Direction) */}
             <div className="relative z-10 lg:col-span-6">
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8] sm:text-sm">
-                Supreme Ads · Creative Performance Studio
+                Supreme Metrix · Creative Performance Studio
               </p>
 
               <h1 className="type-hero mt-4 text-[#202431]">
@@ -1058,7 +1129,7 @@ export default function HomePage() {
                 >
                   <div className="flex items-center justify-between text-xs font-bold uppercase tracking-widest opacity-85">
                     <span>Service {activeService.num}</span>
-                    <span>Supreme Ads</span>
+                    <span>Supreme Metrix</span>
                   </div>
 
                   <div className="mt-4">
@@ -1455,7 +1526,7 @@ export default function HomePage() {
               <div className="sm:col-span-5">
                 <MediaFrame
                   src={IMAGES.heroStudio}
-                  alt="Supreme Ads creative team shaping audience-first ad strategies"
+                  alt="Supreme Metrix creative team shaping audience-first ad strategies"
                   aspectClass="aspect-[4/3] sm:h-full sm:aspect-auto"
                   className="border-0 rounded-none"
                 />
@@ -1593,7 +1664,7 @@ export default function HomePage() {
                     Conceptual Sales Pipeline &amp; Follow-Up Structure
                   </p>
                   <p className="mt-0.5 text-xs text-[#596579]">
-                    Illustrative workflow layout showing how Supreme Ads structures incoming enquiries
+                    Illustrative workflow layout showing how Supreme Metrix structures incoming enquiries
                   </p>
                 </div>
 
@@ -1657,16 +1728,16 @@ export default function HomePage() {
         </div>
       </RevealSection>
 
-      {/* SECTION 09 — WHY SUPREME ADS (Bold Charcoal Editorial Composition — Not Cards) */}
+      {/* SECTION 09 — WHY SUPREME METRIX & THE M-E-T-R-I-X FLOW */}
       <RevealSection
-        id="why-supreme-ads"
+        id="why-supreme-metrix"
         className="scroll-mt-20 bg-[#202431] py-14 text-white sm:py-20 lg:py-24"
       >
         <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12" data-reveal>
             <div className="lg:col-span-5">
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#FF6548] sm:text-sm">
-                09 · Why Supreme Ads
+                09 · Why Supreme Metrix
               </p>
               <h2 className="type-h2 mt-3 text-white">WE LOOK BEYOND THE CLICK.</h2>
               <p className="mt-5 text-base leading-relaxed text-white/75 sm:text-lg">
@@ -1689,6 +1760,86 @@ export default function HomePage() {
                   </span>
                   <p className="font-heading text-lg font-extrabold tracking-tight text-white sm:text-2xl lg:text-[28px]">
                     {item.text}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Creative M-E-T-R-I-X Full Form & Sequential Flow */}
+          <div
+            ref={metrixFlowRef}
+            className="mt-14 border-t border-white/12 pt-12 sm:mt-16 sm:pt-14"
+          >
+            <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A5E65A] sm:text-sm">
+                  What M · E · T · R · I · X Stands For
+                </p>
+                <h3 className="mt-2 font-heading text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+                  The 6-Stage{' '}
+                  <span className="bg-gradient-to-r from-[#7E3AF2] via-[#EC2E7B] to-[#FBB217] bg-clip-text text-transparent">
+                    METRIX
+                  </span>{' '}
+                  Growth Flow
+                </h3>
+              </div>
+
+              {/* Compact Linear Flow Formula */}
+              <div className="flex flex-wrap items-center gap-1.5 text-xs font-bold tracking-wide text-white/85 sm:gap-2 sm:text-sm">
+                {METRIX_FLOW.map((step, idx) => (
+                  <span key={step.letter} className="inline-flex items-center gap-1.5 sm:gap-2">
+                    <span style={{ color: step.color }}>{step.word}</span>
+                    {idx < METRIX_FLOW.length - 1 && (
+                      <ArrowRight className="h-3.5 w-3.5 text-white/40" aria-hidden="true" />
+                    )}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-6">
+              {METRIX_FLOW.map((step, idx) => (
+                <div
+                  key={step.letter}
+                  className="metrix-flow-step group relative flex flex-col justify-between rounded-2xl border border-white/12 bg-white/[0.04] p-5 transition-colors duration-200 hover:border-white/30 hover:bg-white/[0.08]"
+                >
+                  {/* Top spectrum bar */}
+                  <div
+                    className="mb-4 h-1 w-10 rounded-full transition-all duration-300 group-hover:w-full"
+                    style={{ backgroundColor: step.color }}
+                  />
+
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className="font-heading text-4xl font-extrabold leading-none tracking-tight sm:text-[42px]"
+                        style={{ color: step.color }}
+                      >
+                        {step.letter}
+                      </span>
+
+                      {idx < METRIX_FLOW.length - 1 && (
+                        <ArrowRight
+                          className="h-4 w-4 shrink-0 text-white/35 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-white"
+                          aria-hidden="true"
+                        />
+                      )}
+                    </div>
+
+                    <p className="mt-3 font-heading text-lg font-extrabold text-white">
+                      <span style={{ color: step.color }}>{step.letter}</span>
+                      <span className="mx-1.5 text-white/40 font-normal">–</span>
+                      <span>{step.word}</span>
+                    </p>
+
+                    <p className="mt-2 text-xs leading-relaxed text-white/75 sm:text-[13px]">
+                      {step.summary}
+                    </p>
+                  </div>
+
+                  <p className="mt-4 pt-3 border-t border-white/10 font-heading text-[11px] font-bold uppercase tracking-widest text-white/45 tabular-nums">
+                    Stage 0{idx + 1}
                   </p>
                 </div>
               ))}

@@ -99,7 +99,7 @@ async function startServer() {
     }
 
     const whatsappSummary = encodeURIComponent(
-      `Hello Supreme Ads, I just submitted an enquiry (${referenceId}).\nName: ${name}\nBusiness: ${businessName}\nCity: ${city}\nFocus: ${normalizedService}${monthlyBudget ? `\nMonthly Ad Spend: ${monthlyBudget}` : ''}`
+      `Hello Supreme Metrix, I just submitted an enquiry (${referenceId}).\nName: ${name}\nBusiness: ${businessName}\nCity: ${city}\nFocus: ${normalizedService}${monthlyBudget ? `\nMonthly Ad Spend: ${monthlyBudget}` : ''}`
     );
 
     res.status(201).json({
@@ -129,6 +129,10 @@ async function startServer() {
 
   app.use(express.static(distPath, { index: false }));
 
+  app.get('/services/zoho-crm', (_req, res) => {
+    res.redirect(301, '/services/crm-sales-automation');
+  });
+
   app.get('*', (req, res) => {
     if (req.path.startsWith('/api/')) {
       res.status(404).json({ ok: false, error: 'Not found' });
@@ -143,7 +147,7 @@ async function startServer() {
   });
 
   app.listen(port, '0.0.0.0', () => {
-    console.log(`Supreme Ads server listening on http://0.0.0.0:${port}`);
+    console.log(`Supreme Metrix server listening on http://0.0.0.0:${port}`);
   });
 }
 

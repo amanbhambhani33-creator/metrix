@@ -10,16 +10,16 @@ export default function AboutPage() {
   return (
     <>
       <PageSEO
-        title="About Supreme Ads — We Know Your Customer"
-        description="Supreme Ads is a creative performance partner helping Indian businesses understand their audience, build stronger campaigns, generate enquiries, and manage sales."
+        title="About Supreme Metrix — We Know Your Customer"
+        description="Supreme Metrix is a creative performance partner helping Indian businesses understand their audience, build stronger campaigns, generate enquiries, and manage sales."
         path="/about"
         schema={{
           '@context': 'https://schema.org',
           '@type': 'AboutPage',
-          name: 'About Supreme Ads',
+          name: 'About Supreme Metrix',
           url: `${SITE_URL}/about`,
           description:
-            'Supreme Ads helps businesses understand their audience, create effective campaigns, generate quality enquiries, and manage the sales process.',
+            'Supreme Metrix helps businesses understand their audience, create effective campaigns, generate quality enquiries, and manage the sales process.',
         }}
       />
 
@@ -27,7 +27,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-8">
           <div className="max-w-4xl">
             <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8] sm:text-sm">
-              About Supreme Ads
+              About Supreme Metrix
             </p>
             <h1 className="type-h1-page mt-3 text-[#202431]">
               <TypewriterText
@@ -40,7 +40,7 @@ export default function AboutPage() {
               </span>
             </h1>
             <p className="type-body mt-5 max-w-2xl text-[#596579]">
-              Supreme Ads is built as a creative and performance partner for Indian businesses—not
+              Supreme Metrix is built as a creative and performance partner for Indian businesses—not
               just a team that posts graphics or boosts ads. We study who buys from you, shape
               campaigns around real behaviour, and connect enquiries to structured follow-ups.
             </p>
@@ -57,7 +57,7 @@ export default function AboutPage() {
             />
             <MediaFrame
               src={IMAGES.heroStudio}
-              alt="Supreme Ads team collaborating inside modern creative performance studio"
+              alt="Supreme Metrix team collaborating inside modern creative performance studio"
               aspectClass="aspect-[16/9] max-h-[520px] w-full"
               className="relative z-10 rounded-3xl border-2 border-white shadow-xl"
               priority
@@ -96,6 +96,46 @@ export default function AboutPage() {
                   From real estate families in Gurugram to wedding couples in Delhi and B2B buyers
                   in Pune, knowing the audience comes before every ad rupee.
                 </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            data-reveal
+            className="mt-8 rounded-2xl bg-[#101D35] p-6 text-white sm:p-8"
+          >
+            <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#A5E65A]">
+                  What METRIX Means
+                </p>
+                <p className="mt-1 font-heading text-lg font-extrabold text-white sm:text-xl">
+                  Market &rarr; Engage &rarr; Target &rarr; Retain &rarr; Influence &rarr; eXpand
+                </p>
+              </div>
+              <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
+                {[
+                  { letter: 'M', word: 'Market', color: '#7E3AF2' },
+                  { letter: 'E', word: 'Engage', color: '#B832B6' },
+                  { letter: 'T', word: 'Target', color: '#EC2E7B' },
+                  { letter: 'R', word: 'Retain', color: '#FF6548' },
+                  { letter: 'I', word: 'Influence', color: '#FC8324' },
+                  { letter: 'X', word: 'eXpand', color: '#FBB217' },
+                ].map((item) => (
+                  <div
+                    key={item.letter}
+                    className="rounded-xl border border-white/12 bg-white/[0.05] px-3 py-2.5 text-center"
+                  >
+                    <span
+                      className="font-heading text-lg font-extrabold"
+                      style={{ color: item.color }}
+                    >
+                      {item.letter}
+                    </span>
+                    <span className="mx-1 text-white/40">&ndash;</span>
+                    <span className="text-xs font-bold text-white">{item.word}</span>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

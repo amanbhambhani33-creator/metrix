@@ -6,7 +6,7 @@ export const WHATSAPP_BASE_URL = `https://wa.me/${WHATSAPP_NUMBER_RAW}`;
 export function buildWhatsAppUrl(text?: string): string {
   if (!text) {
     return `${WHATSAPP_BASE_URL}?text=${encodeURIComponent(
-      'Hello Supreme Ads, I would like to discuss marketing and lead generation for my business.'
+      'Hello Supreme Metrix, I would like to discuss marketing and lead generation for my business.'
     )}`;
   }
   return `${WHATSAPP_BASE_URL}?text=${encodeURIComponent(text)}`;
@@ -101,7 +101,7 @@ export const SELECTED_WORK: CaseStudyItem[] = [
     accentColor: '#1838E8',
     image: IMAGES.realEstate,
     imageAlt: 'Modern luxury residential apartment towers with landscaped courtyard at golden hour',
-    visualNote: 'Architectural showcase visual representing Supreme Ads real estate campaign structure',
+    visualNote: 'Architectural showcase visual representing Supreme Metrix real estate campaign structure',
     objective:
       'Replace low-intent curiosity clicks with verified homebuyer enquiries and organized site-visit scheduling.',
     strategy:
@@ -126,7 +126,7 @@ export const SELECTED_WORK: CaseStudyItem[] = [
     accentColor: '#FF6548',
     image: IMAGES.weddingVenue,
     imageAlt: 'Upscale Indian wedding courtyard venue with white floral decor and warm evening lighting',
-    visualNote: 'Hospitality venue visual representing Supreme Ads seasonal wedding lead generation',
+    visualNote: 'Hospitality venue visual representing Supreme Metrix seasonal wedding lead generation',
     objective:
       'Generate serious wedding date enquiries well ahead of peak seasonal windows while screening guest capacity upfront.',
     strategy:
@@ -151,7 +151,7 @@ export const SELECTED_WORK: CaseStudyItem[] = [
     accentColor: '#8657E8',
     image: IMAGES.privateTheatre,
     imageAlt: 'Boutique luxury private theatre screening room with cream recliners and warm cove lighting',
-    visualNote: 'Boutique lounge interior representing Supreme Ads private theatre slot campaigns',
+    visualNote: 'Boutique lounge interior representing Supreme Metrix private theatre slot campaigns',
     objective:
       'Build steady weekday and weekend slot bookings across intimate celebration rooms without relying solely on word of mouth.',
     strategy:
@@ -176,7 +176,7 @@ export const SELECTED_WORK: CaseStudyItem[] = [
     accentColor: '#A5E65A',
     image: IMAGES.d2cProduct,
     imageAlt: 'Minimalist Indian D2C wellness and skincare glass dropper bottles on travertine stone',
-    visualNote: 'Commercial studio visual representing Supreme Ads D2C launch architecture',
+    visualNote: 'Commercial studio visual representing Supreme Metrix D2C launch architecture',
     objective:
       'Build sustainable customer acquisition for a skincare range while strengthening product-page trust and repeat orders.',
     strategy:
@@ -201,7 +201,7 @@ export const SELECTED_WORK: CaseStudyItem[] = [
     accentColor: '#1838E8',
     image: IMAGES.b2bFacility,
     imageAlt: 'Modern Indian B2B engineering headquarters and glass conference room overlooking precision facility',
-    visualNote: 'Industrial workspace visual representing Supreme Ads B2B & CRM pipeline integration',
+    visualNote: 'Industrial workspace visual representing Supreme Metrix B2B & CRM pipeline integration',
     objective:
       'Attract verified distributor, OEM, and institutional buyer enquiries while giving sales teams complete visibility over multi-week quote cycles.',
     strategy:
@@ -220,37 +220,39 @@ export const SELECTED_WORK: CaseStudyItem[] = [
 
 export const HEADER_NAV_LINKS = [
   { label: 'Services', path: '/services' },
+  { label: 'Clients', path: '/clients' },
   { label: 'Industries', path: '/industries' },
   { label: 'Our Work', path: '/work' },
   { label: 'About', path: '/about' },
-  { label: 'Contact', path: '/contact' },
 ] as const;
 
 export const FOOTER_GROUPS = [
   {
     heading: 'Performance & Ads',
     links: [
-      { label: 'Meta Ads', path: '/services/meta-ads' },
-      { label: 'Lead Generation', path: '/services/lead-generation' },
-      { label: 'B2B Marketing', path: '/services/b2b-marketing' },
-      { label: 'B2C Marketing', path: '/services/b2c-marketing' },
-      { label: 'D2C & E-commerce', path: '/services/d2c-ecommerce' },
-      { label: 'Product Launch', path: '/services/product-launch' },
+      { label: 'Meta Ads Agency', path: '/meta-ads-agency' },
+      { label: 'Performance Marketing', path: '/performance-marketing' },
+      { label: 'Lead Generation', path: '/lead-generation' },
+      { label: 'Facebook Ads Agency', path: '/facebook-ads-agency' },
+      { label: 'Instagram Ads Agency', path: '/instagram-ads-agency' },
+      { label: 'E-commerce Marketing', path: '/ecommerce-marketing' },
     ],
   },
   {
     heading: 'Industry Specialists',
     links: [
-      { label: 'Real Estate Marketing', path: '/services/real-estate-marketing' },
-      { label: 'Event Marketing', path: '/services/event-marketing' },
-      { label: 'Wedding Lead Generation', path: '/services/wedding-lead-generation' },
-      { label: 'Private Theatre Marketing', path: '/services/private-theatre-marketing' },
+      { label: 'Real Estate Marketing', path: '/real-estate-marketing' },
+      { label: 'Real Estate Meta Ads', path: '/real-estate-meta-ads' },
+      { label: 'Wedding Marketing', path: '/wedding-marketing' },
+      { label: 'Event Marketing', path: '/event-marketing' },
+      { label: 'Fashion Marketing', path: '/fashion-marketing' },
       { label: 'All Industries', path: '/industries' },
     ],
   },
   {
     heading: 'Web, Brand & CRM',
     links: [
+      { label: 'Meta Ads Management', path: '/meta-ads-management' },
       { label: 'CRM & Sales Systems', path: '/services/crm-sales-automation' },
       { label: 'Lead Management', path: '/services/lead-management' },
       { label: 'Website Development', path: '/services/website-development' },
@@ -258,12 +260,12 @@ export const FOOTER_GROUPS = [
     ],
   },
   {
-    heading: 'Company',
+    heading: 'Company & Resources',
     links: [
-      { label: 'Home', path: '/' },
-      { label: 'About Supreme Ads', path: '/about' },
-      { label: 'All Services', path: '/services' },
+      { label: 'Clients Showcase', path: '/clients' },
       { label: 'Selected Work', path: '/work' },
+      { label: 'FAQs', path: '/faqs' },
+      { label: 'About Supreme Metrix', path: '/about' },
       { label: 'Contact Us', path: '/contact' },
     ],
   },

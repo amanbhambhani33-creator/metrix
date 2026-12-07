@@ -1,23 +1,24 @@
-import { MessageCircle, Check, Clock, ShieldCheck } from 'lucide-react';
+import { MessageCircle, Check, Clock, ShieldCheck, Phone } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
 import ContactForm from '../components/ContactForm';
 import TypewriterText from '../components/TypewriterText';
 import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
+import { trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
 
 export default function ContactPage() {
   return (
     <>
       <PageSEO
-        title="Contact Supreme Ads — Let's Talk Growth"
-        description="Get in touch with Supreme Ads via our enquiry form or WhatsApp (+91 9667173693) to discuss Meta Ads, lead generation, website development, and CRM sales systems."
+        title="Contact Supreme Metrix — Let's Talk Growth"
+        description="Get in touch with Supreme Metrix via our enquiry form or WhatsApp (+91 9667173693) to discuss Meta Ads, lead generation, website development, and CRM sales systems."
         path="/contact"
         schema={{
           '@context': 'https://schema.org',
           '@type': 'ContactPage',
-          name: 'Contact Supreme Ads',
+          name: 'Contact Supreme Metrix',
           url: `${SITE_URL}/contact`,
           description:
-            'Reach Supreme Ads on WhatsApp at +91 9667173693 or submit a discovery call request.',
+            'Reach Supreme Metrix on WhatsApp at +91 9667173693 or submit a discovery call request.',
         }}
       />
 
@@ -27,7 +28,7 @@ export default function ContactPage() {
             {/* Left column */}
             <div className="lg:col-span-5">
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8] sm:text-sm">
-                Contact Supreme Ads
+                Contact Supreme Metrix
               </p>
               <h1 className="type-h1-page mt-3 text-[#202431]">
                 <TypewriterText
@@ -42,27 +43,38 @@ export default function ContactPage() {
                 moves your business forward.
               </p>
 
-              {/* Vibrant Direct WhatsApp Box */}
+              {/* Vibrant Direct WhatsApp & Click-to-Call Box */}
               <div className="relative mt-8 overflow-hidden rounded-2xl bg-[#1838E8] p-7 text-white">
                 <p className="text-xs font-bold uppercase tracking-wider text-[#A5E65A]">
-                  Direct WhatsApp
+                  Direct WhatsApp &amp; Phone
                 </p>
                 <p className="mt-2 font-heading text-2xl font-extrabold text-white tabular-nums">
                   {WHATSAPP_NUMBER_DISPLAY}
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-white/85">
-                  Prefer chatting directly? Message us on WhatsApp and tell us about your business
-                  and target customers.
+                  Prefer chatting directly? Message us on WhatsApp or call us to tell us about your
+                  business and target customers.
                 </p>
-                <a
-                  href={buildWhatsAppUrl()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-5 inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-[#A5E65A] px-5 py-3 text-sm font-bold uppercase tracking-wide text-[#101D35] transition-colors hover:bg-[#95d64a]"
-                >
-                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                  <span>Message on WhatsApp Now</span>
-                </a>
+                <div className="mt-5 flex flex-col gap-2.5 sm:flex-row">
+                  <a
+                    href={buildWhatsAppUrl()}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackWhatsAppClick('contact_page_card')}
+                    className="inline-flex min-h-[48px] flex-1 items-center justify-center gap-2 rounded-full bg-[#A5E65A] px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-[#101D35] transition-colors hover:bg-[#95d64a]"
+                  >
+                    <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                    <span>WhatsApp Now</span>
+                  </a>
+                  <a
+                    href="tel:+919667173693"
+                    onClick={() => trackPhoneClick('contact_page_card')}
+                    className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-5 py-3 text-xs font-bold uppercase tracking-wide text-white transition-colors hover:bg-white/20"
+                  >
+                    <Phone className="h-4 w-4" aria-hidden="true" />
+                    <span>Call Desk</span>
+                  </a>
+                </div>
               </div>
 
               <div className="mt-8 space-y-4 rounded-2xl border border-[#E5EAF2] bg-[#F5F8FC] p-6">

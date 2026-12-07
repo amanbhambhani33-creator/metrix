@@ -11,18 +11,38 @@ import WorkPage from './pages/WorkPage';
 import IndustriesPage from './pages/IndustriesPage';
 import ContactPage from './pages/ContactPage';
 import RealEstatePortalComparisonPage from './pages/RealEstatePortalComparisonPage';
+import ClientsPage from './pages/ClientsPage';
+import SeoLandingPage from './pages/SeoLandingPage';
+import FaqPage from './pages/FaqPage';
+import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
+import TermsPage from './pages/TermsPage';
+import CookiePolicyPage from './pages/CookiePolicyPage';
+import NotFoundPage from './pages/NotFoundPage';
+import { SEO_LANDING_LIST } from './data/seoLandingPages';
+import { initTrackingScripts } from './lib/analytics';
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
+    if (hash) {
+      const target = document.getElementById(hash.replace('#', ''));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+    }
     window.scrollTo({ top: 0, behavior: 'auto' });
-  }, [pathname]);
+  }, [pathname, hash]);
 
   return null;
 }
 
 export default function App() {
+  useEffect(() => {
+    initTrackingScripts();
+  }, []);
+
   return (
     <MotionConfig reducedMotion="never">
       <BrowserRouter>
@@ -32,6 +52,7 @@ export default function App() {
           <main className="flex-1">
             <Routes>
               <Route path="/" element={<HomePage />} />
+              <Route path="/clients" element={<ClientsPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/services" element={<ServicesIndexPage />} />
               <Route
@@ -39,14 +60,31 @@ export default function App() {
                 element={<Navigate to="/services/crm-sales-automation" replace />}
               />
               <Route path="/services/:slug" element={<ServiceDetailPage />} />
+
+              {/* 13 Search-Intent SEO / AEO / GEO Landing Pages */}
+              {SEO_LANDING_LIST.map((seoPage) => (
+                <Route
+                  key={seoPage.path}
+                  path={seoPage.path}
+                  element={<SeoLandingPage page={seoPage} />}
+                />
+              ))}
+
               <Route
                 path="/insights/property-portals-vs-facebook-instagram-ads"
                 element={<RealEstatePortalComparisonPage />}
               />
               <Route path="/work" element={<WorkPage />} />
               <Route path="/industries" element={<IndustriesPage />} />
+              <Route path="/faqs" element={<FaqPage />} />
               <Route path="/contact" element={<ContactPage />} />
-              <Route path="*" element={<Navigate to="/" replace />} />
+
+              {/* DPDP & Legal Pages */}
+              <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+              <Route path="/terms-and-conditions" element={<TermsPage />} />
+              <Route path="/cookie-policy" element={<CookiePolicyPage />} />
+
+              <Route path="*" element={<NotFoundPage />} />
             </Routes>
           </main>
           <Footer />

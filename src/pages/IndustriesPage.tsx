@@ -100,13 +100,13 @@ export default function IndustriesPage() {
   return (
     <>
       <PageSEO
-        title="Industries & Indian Markets We Serve — Supreme Ads"
+        title="Industries & Indian Markets We Serve — Supreme Metrix"
         description="Industry-specific Meta Ads, lead generation, and CRM strategies for Real Estate, Events, Weddings, Private Theatres, B2B, B2C, D2C, and Retail across major Indian cities."
         path="/industries"
         schema={{
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: 'Industries Served by Supreme Ads',
+          name: 'Industries Served by Supreme Metrix',
           url: `${SITE_URL}/industries`,
           description:
             'Tailored customer research, Meta Ads, and CRM sales systems across Indian business sectors and metro markets.',
@@ -168,7 +168,7 @@ export default function IndustriesPage() {
                       {sector.buyerMindset}
                     </p>
                     <p className="mt-2.5 text-sm leading-relaxed text-[#596579]">
-                      <strong className="text-[#202431]">How Supreme Ads helps: </strong>
+                      <strong className="text-[#202431]">How Supreme Metrix helps: </strong>
                       {sector.howWeHelp}
                     </p>
                   </div>

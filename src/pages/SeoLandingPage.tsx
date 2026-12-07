@@ -1,0 +1,350 @@
+import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, ChevronDown, MessageCircle, Phone, Sparkles } from 'lucide-react';
+import PageSEO from '../components/PageSEO';
+import MediaFrame from '../components/MediaFrame';
+import RevealSection from '../components/RevealSection';
+import TypewriterText from '../components/TypewriterText';
+import ContactForm from '../components/ContactForm';
+import type { SeoLandingPageContent } from '../data/seoLandingPages';
+import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
+import { trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
+
+interface SeoLandingPageProps {
+  page: SeoLandingPageContent;
+}
+
+export default function SeoLandingPage({ page }: SeoLandingPageProps) {
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
+
+  const schema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        name: page.seoTitle,
+        description: page.seoDescription,
+        url: `${SITE_URL}${page.path}`,
+      },
+      {
+        '@type': 'Service',
+        name: page.title,
+        serviceType: page.title,
+        provider: {
+          '@type': 'Organization',
+          name: 'Supreme Metrix',
+          url: SITE_URL,
+          telephone: '+91-9667173693',
+        },
+        areaServed: ['Delhi NCR', 'Mumbai', 'Bengaluru', 'Hyderabad', 'Pune', 'India'],
+        description: page.seoDescription,
+        url: `${SITE_URL}${page.path}`,
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: page.title, item: `${SITE_URL}${page.path}` },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: page.aeoQuestions.map((item) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.answer,
+          },
+        })),
+      },
+    ],
+  };
+
+  return (
+    <>
+      <PageSEO
+        title={page.seoTitle}
+        description={page.seoDescription}
+        path={page.path}
+        schema={schema}
+      />
+
+      {/* Hero Section */}
+      <section className="bg-white pt-10 pb-16 sm:pt-14 sm:pb-20">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+          <nav
+            aria-label="Breadcrumb"
+            className="mb-6 flex flex-wrap items-center gap-2 text-xs font-medium text-[#596579] sm:text-sm"
+          >
+            <Link to="/" className="hover:text-[#1838E8]">
+              Home
+            </Link>
+            <span aria-hidden="true">/</span>
+            <Link to="/services" className="hover:text-[#1838E8]">
+              Solutions
+            </Link>
+            <span aria-hidden="true">/</span>
+            <span className="font-bold" style={{ color: page.accentColor }}>
+              {page.title}
+            </span>
+          </nav>
+
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-stretch">
+            <div className="flex flex-col justify-center lg:col-span-6">
+              <p
+                className="text-xs font-bold uppercase tracking-[0.15em] sm:text-sm"
+                style={{ color: page.accentColor }}
+              >
+                {page.categoryLabel}
+              </p>
+              <h1 className="type-h1-page mt-3 text-[#202431]">
+                <TypewriterText
+                  text={page.h1Main}
+                  speedMs={24}
+                  cursorColorClass="bg-[#1838E8]"
+                />{' '}
+                <span className="highlight-lime inline-block text-[#101D35]">
+                  {page.h1Highlight}
+                </span>
+              </h1>
+              <p className="type-body mt-5 text-[#596579]">{page.heroIntro}</p>
+
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+                <a
+                  href="#consultation-form"
+                  className="inline-flex min-h-[50px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-7 py-3 text-xs font-bold uppercase tracking-wide text-white transition-opacity hover:opacity-90"
+                  style={{ backgroundColor: page.accentColor }}
+                >
+                  <span>Book Consultation</span>
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+                <a
+                  href={buildWhatsAppUrl(
+                    `Hello Supreme Metrix, I am interested in ${page.title} for my business.`
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick(`seo_${page.slug}`)}
+                  className="inline-flex min-h-[50px] w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-[#202431] bg-white px-5 py-3 text-xs font-bold uppercase tracking-wide text-[#202431] hover:bg-[#F5F8FC]"
+                >
+                  <MessageCircle className="h-4 w-4 text-[#1838E8]" aria-hidden="true" />
+                  <span>WhatsApp Us</span>
+                </a>
+                <a
+                  href="tel:+919667173693"
+                  onClick={() => trackPhoneClick(`seo_${page.slug}`)}
+                  className="inline-flex min-h-[50px] w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-[#E5EAF2] bg-[#F5F8FC] px-5 py-3 text-xs font-bold text-[#101D35] hover:border-[#1838E8]"
+                >
+                  <Phone className="h-4 w-4 text-[#1838E8]" aria-hidden="true" />
+                  <span>{WHATSAPP_NUMBER_DISPLAY}</span>
+                </a>
+              </div>
+            </div>
+
+            <div className="relative lg:col-span-6">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -top-6 -right-4 h-64 w-64 rounded-full opacity-55 blur-3xl"
+                style={{
+                  background: `radial-gradient(circle, ${page.accentColor} 0%, #A5E65A 70%, transparent 100%)`,
+                }}
+              />
+              <MediaFrame
+                src={page.image}
+                alt={page.imageAlt}
+                aspectClass="aspect-[4/3] lg:h-full lg:aspect-auto lg:min-h-[400px]"
+                className="relative z-10 rounded-3xl border-2 border-white shadow-xl shadow-[#101D35]/10"
+                priority
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Answer-First AEO & Customer Reality Strip */}
+      <RevealSection className="bg-[#F5F8FC] py-16 sm:py-20">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12" data-reveal>
+            {/* AEO Quick Answer Card */}
+            <div className="rounded-3xl bg-[#202431] p-7 text-white sm:p-9 lg:col-span-7">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-[#A5E65A]">
+                <Sparkles className="h-4 w-4" aria-hidden="true" />
+                <span>Direct Answer</span>
+              </div>
+              <h2 className="type-h3 mt-3 text-white">{page.aeoSummaryHeading}</h2>
+              <p className="mt-4 text-[15px] leading-relaxed text-white/90 sm:text-base">
+                {page.aeoSummaryAnswer}
+              </p>
+              <div className="mt-6 border-t border-white/15 pt-5">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#A5E65A]">
+                  Indian Market Context
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-white/75">
+                  {page.indianMarketNuance}
+                </p>
+              </div>
+            </div>
+
+            {/* Reality & Perspective Card */}
+            <div className="flex flex-col justify-between rounded-3xl border border-[#E5EAF2] bg-white p-7 sm:p-9 lg:col-span-5">
+              <div>
+                <p
+                  className="text-xs font-bold uppercase tracking-[0.14em]"
+                  style={{ color: page.accentColor }}
+                >
+                  Strategy Perspective
+                </p>
+                <h2 className="type-h3 mt-3 text-[#202431]">{page.customerRealityHeading}</h2>
+                <p className="mt-4 text-[15px] leading-relaxed text-[#596579]">
+                  {page.customerRealityCopy}
+                </p>
+              </div>
+
+              <div className="mt-7 border-t border-[#E5EAF2] pt-5">
+                <Link
+                  to="/clients"
+                  className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1838E8] hover:underline"
+                >
+                  <span>Explore Brands We Partner With</span>
+                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </RevealSection>
+
+      {/* Execution Pillars */}
+      <RevealSection className="bg-white py-16 sm:py-20">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl" data-reveal>
+            <p
+              className="text-xs font-bold uppercase tracking-[0.14em] sm:text-sm"
+              style={{ color: page.accentColor }}
+            >
+              Execution Architecture
+            </p>
+            <h2 className="type-h2 mt-3 text-[#202431]">
+              How Supreme Metrix executes{' '}
+              <span className="highlight-lime inline-block text-[#101D35]">{page.title}.</span>
+            </h2>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+            {page.executionPillars.map((pillar) => (
+              <div
+                key={pillar.step}
+                data-reveal
+                className="rounded-2xl border border-[#E5EAF2] bg-[#F5F8FC]/65 p-7"
+              >
+                <span
+                  className="font-mono text-base font-bold tabular-nums"
+                  style={{ color: page.accentColor }}
+                >
+                  {pillar.step}.
+                </span>
+                <h3 className="type-h3 mt-2 text-[#202431]">{pillar.heading}</h3>
+                <p className="mt-3 text-[15px] leading-relaxed text-[#596579]">{pillar.detail}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </RevealSection>
+
+      {/* AEO Questions & Internal Cross-Links */}
+      <RevealSection className="bg-[#F5F8FC] py-16 sm:py-20">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-5" data-reveal>
+              <p
+                className="text-xs font-bold uppercase tracking-[0.14em]"
+                style={{ color: page.accentColor }}
+              >
+                Common Questions
+              </p>
+              <h2 className="type-h2 mt-3 text-[#202431]">
+                Clear answers about {page.title}.
+              </h2>
+              <p className="mt-3 text-[15px] text-[#596579]">
+                Transparent expectations—never inflated promises or artificial guarantees.
+              </p>
+
+              <div className="mt-8 border-t border-[#E5EAF2] pt-6">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#202431]">
+                  Explore Related Pages
+                </p>
+                <div className="mt-3 flex flex-col gap-2.5">
+                  {page.relatedLinks.map((rel) => (
+                    <Link
+                      key={rel.path}
+                      to={rel.path}
+                      className="inline-flex items-center gap-2 text-sm font-bold text-[#1838E8] hover:underline"
+                    >
+                      <span>{rel.label}</span>
+                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <div className="space-y-3 lg:col-span-7" data-reveal>
+              {page.aeoQuestions.map((faq, idx) => {
+                const isOpen = openFaq === idx;
+                return (
+                  <div key={faq.question} className="rounded-xl border border-[#E5EAF2] bg-white">
+                    <button
+                      type="button"
+                      onClick={() => setOpenFaq(isOpen ? null : idx)}
+                      aria-expanded={isOpen}
+                      className="flex min-h-[56px] w-full items-center justify-between gap-4 px-6 py-4 text-left font-heading text-base font-bold text-[#202431]"
+                    >
+                      <span>{faq.question}</span>
+                      <ChevronDown
+                        className={`h-5 w-5 shrink-0 text-[#596579] transition-transform duration-150 ${
+                          isOpen ? 'rotate-180 text-[#1838E8]' : ''
+                        }`}
+                      />
+                    </button>
+                    {isOpen && (
+                      <div className="border-t border-[#E5EAF2] px-6 py-4 text-[15px] leading-relaxed text-[#596579]">
+                        {faq.answer}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </RevealSection>
+
+      {/* Conversion Form */}
+      <RevealSection id="consultation-form" className="bg-white py-16 sm:py-20">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start" data-reveal>
+            <div className="lg:col-span-5">
+              <p
+                className="text-xs font-bold uppercase tracking-[0.14em]"
+                style={{ color: page.accentColor }}
+              >
+                Start Your Strategy
+              </p>
+              <h2 className="type-h2 mt-3 text-[#202431]">
+                Build your {page.title} roadmap with Supreme Metrix.
+              </h2>
+              <p className="type-body mt-4 text-[#596579]">
+                Share your business name, city, and current goals. Our team will follow up via call
+                or WhatsApp with an actionable, transparent assessment.
+              </p>
+            </div>
+            <div className="lg:col-span-7">
+              <ContactForm defaultService={page.formDefaultService} />
+            </div>
+          </div>
+        </div>
+      </RevealSection>
+    </>
+  );
+}

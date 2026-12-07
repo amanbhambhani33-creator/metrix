@@ -38,7 +38,7 @@ export default function ServiceDetailPage() {
         name: service.title,
         provider: {
           '@type': 'Organization',
-          name: 'Supreme Ads',
+          name: 'Supreme Metrix',
           url: SITE_URL,
         },
         areaServed: 'India',
@@ -107,7 +107,7 @@ export default function ServiceDetailPage() {
                 </Link>
                 <a
                   href={buildWhatsAppUrl(
-                    `Hello Supreme Ads, I want to learn more about ${service.title} for my business.`
+                    `Hello Supreme Metrix, I want to learn more about ${service.title} for my business.`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -195,7 +195,7 @@ export default function ServiceDetailPage() {
               How We Execute
             </p>
             <h2 className="type-h2 mt-3 text-[#202431]">
-              What Supreme Ads builds for{' '}
+              What Supreme Metrix builds for{' '}
               <span className="highlight-lime inline-block text-[#101D35]">{service.title}.</span>
             </h2>
           </div>
@@ -337,7 +337,7 @@ export default function ServiceDetailPage() {
                 Your Next Customer Could Start Here
               </p>
               <h2 className="type-h2 mt-3 text-[#202431]">
-                Plan your {service.title} strategy with Supreme Ads.
+                Plan your {service.title} strategy with Supreme Metrix.
               </h2>
               <p className="type-body mt-4 text-[#596579]">
                 Share your business name, city, and what you want to achieve. We will reply with a

@@ -39,7 +39,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/meta-ads',
     title: 'Meta Ads',
     category: 'Performance Advertising',
-    seoTitle: 'Meta Ads Agency India — Affordable Facebook & Instagram Ads | Supreme Ads',
+    seoTitle: 'Meta Ads Agency India — Affordable Facebook & Instagram Ads | Supreme Metrix',
     seoDescription:
       'Facebook and Instagram advertising agency for Indian businesses. Structured Meta Ads management, small-budget creative testing, and conversion tracking built for real sales.',
     kicker: 'Facebook & Instagram Advertising Agency',
@@ -111,7 +111,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/lead-generation',
     title: 'Lead Generation',
     category: 'Performance Advertising',
-    seoTitle: 'Affordable Lead Generation Agency India — Qualified Enquiries | Supreme Ads',
+    seoTitle: 'Affordable Lead Generation Agency India — Qualified Enquiries | Supreme Metrix',
     seoDescription:
       'Affordable Facebook and Instagram lead generation services for small and local Indian businesses. Capture qualified customer enquiries with clear qualification and CRM follow-up.',
     kicker: 'Affordable Lead Generation & Enquiry Qualification',
@@ -183,7 +183,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/real-estate-marketing',
     title: 'Real Estate Marketing',
     category: 'Industry Verticals',
-    seoTitle: 'Real Estate Lead Generation Agency & Property Meta Ads India | Supreme Ads',
+    seoTitle: 'Real Estate Lead Generation Agency & Property Meta Ads India | Supreme Metrix',
     seoDescription:
       'Property lead generation services for builders, developers, channel partners, and property dealers. Qualified residential and commercial real estate enquiries via Meta Ads and CRM.',
     kicker: 'Real Estate Project Marketing & Property Buyer Leads',
@@ -261,7 +261,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/event-marketing',
     title: 'Event Marketing',
     category: 'Industry Verticals',
-    seoTitle: 'Event Marketing Agency India — Event Booking & Ticket Enquiries | Supreme Ads',
+    seoTitle: 'Event Marketing Agency India — Event Booking & Ticket Enquiries | Supreme Metrix',
     seoDescription:
       'Event marketing agency helping expos, conferences, concerts, and corporate events generate attendee registrations, ticket sales, and exhibitor booking enquiries across India.',
     kicker: 'Ticket Sales, Registrations & Exhibitor Enquiries',
@@ -328,7 +328,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/wedding-lead-generation',
     title: 'Wedding Lead Generation',
     category: 'Industry Verticals',
-    seoTitle: 'Wedding Marketing Agency & Venue Lead Generation India | Supreme Ads',
+    seoTitle: 'Wedding Marketing Agency & Venue Lead Generation India | Supreme Metrix',
     seoDescription:
       'Dedicated wedding marketing agency for banquet halls, resorts, planners, and bridal brands. Capture qualified wedding venue and celebration booking enquiries across India.',
     kicker: 'Venues, Planners, Decor & Bridal Brands',
@@ -395,7 +395,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/private-theatre-marketing',
     title: 'Private Theatre Marketing',
     category: 'Industry Verticals',
-    seoTitle: 'Private Theatre Marketing Agency India — Daily Slot Bookings | Supreme Ads',
+    seoTitle: 'Private Theatre Marketing Agency India — Daily Slot Bookings | Supreme Metrix',
     seoDescription:
       'Increase weekday and weekend slot occupancy for private theatre and celebration lounge brands across India with hyper-local Meta Ads and booking funnels.',
     kicker: 'Birthday, Proposal & Celebration Slot Bookings',
@@ -461,7 +461,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/b2b-marketing',
     title: 'B2B Marketing',
     category: 'Performance Advertising',
-    seoTitle: 'B2B Lead Generation Agency India — Industrial & Enterprise Leads | Supreme Ads',
+    seoTitle: 'B2B Lead Generation Agency India — Industrial & Enterprise Leads | Supreme Metrix',
     seoDescription:
       'B2B lead generation agency for Indian manufacturers, OEMs, SaaS, and corporate service firms. Generate qualified business enquiries supported by CRM pipeline tracking.',
     kicker: 'Enterprise, Industrial & Distributor Growth',
@@ -528,7 +528,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/b2c-marketing',
     title: 'B2C Marketing',
     category: 'Performance Advertising',
-    seoTitle: 'Retail Marketing Agency & Showroom Lead Generation India | Supreme Ads',
+    seoTitle: 'Retail Marketing Agency & Showroom Lead Generation India | Supreme Metrix',
     seoDescription:
       'Retail store marketing, showroom lead generation, and local B2C customer acquisition for clinics, jewellery, furniture, education, and consumer businesses in India.',
     kicker: 'Retail Store Marketing, Showroom Footfall & Local B2C Growth',
@@ -595,7 +595,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/d2c-ecommerce',
     title: 'D2C & E-commerce',
     category: 'Performance Advertising',
-    seoTitle: 'D2C Marketing Agency & Ecommerce Meta Ads India | Supreme Ads',
+    seoTitle: 'D2C Marketing Agency & Ecommerce Meta Ads India | Supreme Metrix',
     seoDescription:
       'D2C marketing agency scaling online stores with ecommerce Meta Ads, creative testing, mobile storefront conversion clarity, and repeat-purchase CRM flows across India.',
     kicker: 'Online Store Growth, ROAS & Customer Retention',
@@ -662,7 +662,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/product-launch',
     title: 'Product Launch',
     category: 'Performance Advertising',
-    seoTitle: 'Product Launch Marketing Agency India | Supreme Ads',
+    seoTitle: 'Product Launch Marketing Agency India | Supreme Metrix',
     seoDescription:
       'Launch new products, collections, and services across India with structured pre-launch demand, launch-week Meta Ads, and conversion landing pages.',
     kicker: 'Pre-Launch Waitlists & Go-To-Market Campaigns',
@@ -729,7 +729,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/social-media-management',
     title: 'Social Media Management',
     category: 'Brand & Web',
-    seoTitle: 'Social Media Management Agency India — Content & Brand Trust | Supreme Ads',
+    seoTitle: 'Social Media Management Agency India — Content & Brand Trust | Supreme Metrix',
     seoDescription:
       'Consistent, business-focused social media management for Indian brands. Build customer trust on Instagram, Facebook, and LinkedIn without fluff.',
     kicker: 'Content Strategy, Reels & Brand Credibility',
@@ -778,7 +778,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     imageAlt: 'Creative agency studio planning brand content and social media calendars',
     faqs: [
       {
-        question: 'How is Supreme Ads different from typical social media agencies?',
+        question: 'How is Supreme Metrix different from typical social media agencies?',
         answer:
           'We do not post filler graphics just to keep a grid busy. Every content piece is planned alongside your customer profile and paid acquisition goals so your profile actively supports conversions.',
       },
@@ -796,7 +796,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/crm-sales-automation',
     title: 'CRM & Sales Automation',
     category: 'CRM & Sales Systems',
-    seoTitle: 'CRM & Lead Follow-Up Systems, Pipeline & Automation India | Supreme Ads',
+    seoTitle: 'CRM & Lead Follow-Up Systems, Pipeline & Automation India | Supreme Metrix',
     seoDescription:
       'CRM, sales pipeline management, and marketing automation for Indian businesses. Connect ads and WhatsApp into organized follow-up workflows that convert leads into customers.',
     kicker: 'Pipeline Architecture & Automated Follow-Ups',
@@ -862,7 +862,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/lead-management',
     title: 'Lead Management',
     category: 'CRM & Sales Systems',
-    seoTitle: 'Lead Management Services — Convert Business Leads Into Customers | Supreme Ads',
+    seoTitle: 'Lead Management Services — Convert Business Leads Into Customers | Supreme Metrix',
     seoDescription:
       'Structured lead management services to organize enquiries, accelerate first response, improve sales follow-ups, and convert leads into customers across India.',
     kicker: 'Speed-to-Lead, Qualification & Follow-Up Hygiene',
@@ -928,7 +928,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     path: '/services/website-development',
     title: 'Website Development',
     category: 'Brand & Web',
-    seoTitle: 'Website Development & Conversion Landing Pages India | Supreme Ads',
+    seoTitle: 'Website Development & Conversion Landing Pages India | Supreme Metrix',
     seoDescription:
       'Fast, mobile-first business websites and high-converting landing pages designed for Indian businesses. Built for clarity, Core Web Vitals, SEO, and lead capture.',
     kicker: 'Fast Business Websites & Conversion Landing Pages',

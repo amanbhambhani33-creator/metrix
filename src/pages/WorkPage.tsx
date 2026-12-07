@@ -33,13 +33,13 @@ export default function WorkPage() {
   return (
     <>
       <PageSEO
-        title="Selected Work & Case Studies — Supreme Ads"
-        description="Explore Supreme Ads campaign work across Events & Entertainment, Weddings, Real Estate, D2C & Product Brands, and Retail & Business Marketing in India."
+        title="Selected Work & Case Studies — Supreme Metrix"
+        description="Explore Supreme Metrix campaign work across Events & Entertainment, Weddings, Real Estate, D2C & Product Brands, and Retail & Business Marketing in India."
         path="/work"
         schema={{
           '@context': 'https://schema.org',
           '@type': 'CollectionPage',
-          name: 'Selected Work — Supreme Ads',
+          name: 'Selected Work — Supreme Metrix',
           url: `${SITE_URL}/work`,
           description:
             'Campaign strategy, creative execution, and sales workflows across Indian industries.',

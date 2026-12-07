@@ -4,11 +4,14 @@ import { motion, useScroll, useSpring } from 'motion/react';
 import { Menu, X, ChevronDown, ArrowRight, MessageCircle, Zap } from 'lucide-react';
 import { HEADER_NAV_LINKS, buildWhatsAppUrl, WHATSAPP_NUMBER_DISPLAY } from '../data/siteData';
 import { SERVICE_LIST } from '../data/servicePages';
+import BrandLogo from './BrandLogo';
 
 const PRIMARY_MOBILE_LINKS = [
+  { label: 'Clients', path: '/clients' },
   { label: 'Services', path: '/services' },
   { label: 'Industries', path: '/industries' },
   { label: 'Our Work', path: '/work' },
+  { label: 'FAQs', path: '/faqs' },
   { label: 'About', path: '/about' },
 ] as const;
 
@@ -84,13 +87,14 @@ export default function Navbar() {
     <>
       <header className="sticky top-0 z-50 border-b border-[#E5EAF2] bg-white/95 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-[1320px] items-center justify-between gap-4 px-4 sm:px-6 lg:h-[74px] lg:gap-8 lg:px-8">
-          {/* Zone 1: Single-line Bold Wordmark */}
+          {/* Zone 1: Brand Mark + Geometric Wordmark */}
           <Link
             to="/"
             onClick={() => setMobileOpen(false)}
-            className="font-heading text-[19px] sm:text-[20px] font-extrabold tracking-[-0.03em] text-[#202431] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1838E8]"
+            aria-label="Supreme Metrix Home"
+            className="inline-flex items-center whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1838E8]"
           >
-            SUPREME <span className="text-[#1838E8]">ADS</span>
+            <BrandLogo variant="light" size="sm" />
           </Link>
 
           {/* Zone 2: Clean single-line desktop nav links */}

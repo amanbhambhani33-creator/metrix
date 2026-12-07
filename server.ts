@@ -119,7 +119,7 @@ async function startServer() {
     }
 
     const whatsappSummary = encodeURIComponent(
-      `Hello Supreme Ads, I just submitted an enquiry (${referenceId}).\nName: ${enquiry.name}\nBusiness: ${enquiry.businessName}\nCity: ${enquiry.city}\nFocus: ${enquiry.service}${enquiry.monthlyBudget ? `\nMonthly Ad Spend: ${enquiry.monthlyBudget}` : ''}`
+      `Hello Supreme Metrix, I just submitted an enquiry (${referenceId}).\nName: ${enquiry.name}\nBusiness: ${enquiry.businessName}\nCity: ${enquiry.city}\nFocus: ${enquiry.service}${enquiry.monthlyBudget ? `\nMonthly Ad Spend: ${enquiry.monthlyBudget}` : ''}`
     );
 
     res.status(201).json({
@@ -128,6 +128,10 @@ async function startServer() {
       whatsappUrl: `https://wa.me/919667173693?text=${whatsappSummary}`,
       message: 'Your enquiry has been received. Our team will reach out shortly, or you can message us directly on WhatsApp.',
     });
+  });
+
+  app.get('/services/zoho-crm', (_req: Request, res: Response) => {
+    res.redirect(301, '/services/crm-sales-automation');
   });
 
   if (!isProduction) {
@@ -163,7 +167,7 @@ async function startServer() {
   }
 
   app.listen(port, '0.0.0.0', () => {
-    console.log(`Supreme Ads server listening on http://0.0.0.0:${port}`);
+    console.log(`Supreme Metrix server listening on http://0.0.0.0:${port}`);
   });
 }
 

@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { CheckCircle2, AlertCircle, MessageCircle, ArrowRight, Loader2 } from 'lucide-react';
 import { WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
+import { trackLeadSubmission, trackWhatsAppClick } from '../lib/analytics';
 
 const SERVICE_OPTIONS = [
   'Meta Ads & Performance Marketing',
@@ -95,6 +96,7 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
         return;
       }
 
+      trackLeadSubmission(service, city.trim());
       setSuccessData({
         referenceId: data.referenceId,
         whatsappUrl: data.whatsappUrl || buildWhatsAppUrl(),
@@ -129,6 +131,7 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
                 href={successData.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick('contact_form_success')}
                 className="inline-flex min-h-[48px] items-center gap-2 rounded-lg bg-[#168DDA] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1279BD]"
               >
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
@@ -331,6 +334,7 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
           href={buildWhatsAppUrl()}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => trackWhatsAppClick('contact_form_direct')}
           className="inline-flex min-h-[44px] items-center justify-center gap-2 text-sm font-semibold text-[#202431] hover:text-[#1838E8]"
         >
           <MessageCircle className="h-4 w-4 text-[#1838E8]" aria-hidden="true" />

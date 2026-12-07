@@ -33,13 +33,13 @@ export default function ServicesIndexPage() {
   return (
     <>
       <PageSEO
-        title="Services — Meta Ads, Lead Generation, Websites & CRM | Supreme Ads"
-        description="Explore all 14 performance marketing, industry lead generation, website development, social media, and CRM sales automation services offered by Supreme Ads across India."
+        title="Services — Meta Ads, Lead Generation, Websites & CRM | Supreme Metrix"
+        description="Explore all 14 performance marketing, industry lead generation, website development, social media, and CRM sales automation services offered by Supreme Metrix across India."
         path="/services"
         schema={{
           '@context': 'https://schema.org',
           '@type': 'CollectionPage',
-          name: 'Supreme Ads Services',
+          name: 'Supreme Metrix Services',
           url: `${SITE_URL}/services`,
           description:
             'Complete performance marketing, industry lead generation, website development, and CRM automation services.',
