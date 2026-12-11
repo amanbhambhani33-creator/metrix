@@ -172,6 +172,78 @@ const ALL_FAQS: FaqItem[] = [
     relatedLabel: 'CRM & Sales Automation',
     relatedPath: '/services/crm-sales-automation',
   },
+  {
+    id: 'how-meta-ads-work-faq',
+    question: 'How do Meta Ads work for lead generation and online sales?',
+    category: 'Meta Ads & Facebook Advertising',
+    answer:
+      'Meta Ads match your creatives to high-intent Instagram and Facebook users through real-time auction optimization. By sending clean Conversion API and Pixel signals back from qualified lead forms, WhatsApp chats, or website checkouts, Meta learns who your best customers are during the initial 50-event learning phase and scales delivery efficiently.',
+    relatedLabel: 'Read How Meta Ads Work Guide',
+    relatedPath: '/how-meta-ads-work',
+  },
+  {
+    id: 'portals-vs-meta-new-projects',
+    question: 'Are property portals (like 99acres or Magicbricks) or Meta Ads better for new project leads?',
+    category: 'Real Estate Lead Generation',
+    answer:
+      'Property portals capture active searchers looking at resale or ready-to-move apartments—often sharing leads with multiple agents. Meta Ads excel at building an exclusive, branded pipeline for new project launches, gated residential towers, and luxury developments where visual storytelling and ticket-size qualification matter.',
+    relatedLabel: 'Portals vs Meta Ads Comparison',
+    relatedPath: '/insights/property-portals-vs-facebook-instagram-ads',
+  },
+  {
+    id: 'bangalore-delhi-pan-india-real-estate',
+    question: 'Do you generate real estate and business leads in Bangalore, Delhi NCR, and pan-India?',
+    category: 'Real Estate Lead Generation',
+    answer:
+      'Yes. We run micro-market campaigns across Delhi, Gurugram, Noida, Greater Noida, Bengaluru (Whitefield, Sarjapur Road, ORR, North Bangalore), Mumbai, Pune, Hyderabad, Chennai, and Ahmedabad—tailoring ad hooks, budget filters, and WhatsApp CRM pipelines to each local buyer profile.',
+    relatedLabel: 'Explore Bangalore Real Estate Leads',
+    relatedPath: '/bangalore-real-estate-leads',
+  },
+  {
+    id: 'meta-ads-vs-google-ads-faq',
+    question: 'Should we run Meta Ads or Google Ads first for our business in India?',
+    category: 'Meta Ads & Facebook Advertising',
+    answer:
+      'Meta Ads (Facebook & Instagram) work best when buyers need visual storytelling, lifestyle proof, or discovery—such as D2C brands, weddings, private venues, and new real estate launches—often at lower entry cost than competitive Google Search CPCs. Combining strong Meta Ads with clean organic search SEO gives you both demand creation and search capture.',
+    relatedLabel: 'Compare Meta Ads vs Google Ads',
+    relatedPath: '/meta-ads-vs-google-ads',
+  },
+  {
+    id: 'meta-ads-services-scope-faq',
+    question: 'What is included in Supreme Metrix Meta Ads services?',
+    category: 'Meta Ads & Facebook Advertising',
+    answer:
+      'Our Meta Ads services cover Meta Business Manager and Pixel/Conversion API setup, cold prospecting and retargeting campaign architecture, weekly Reels and static creative testing, custom lead-qualification forms or landing pages, and WhatsApp/CRM routing inside your own ad account.',
+    relatedLabel: 'Explore Meta Ads Services',
+    relatedPath: '/meta-ads-services',
+  },
+  {
+    id: 'big-fat-wedding-planners-faq',
+    question: 'How do wedding planners and decorators get high-budget big fat wedding enquiries?',
+    category: 'Performance Marketing',
+    answer:
+      'High-budget wedding planners and luxury decorators attract qualified families by showcasing full-scale venue transformations and guest hospitality in Instagram Reels ads, targeting feeder Tier-1 and NRI households months before muhurat dates, and pre-screening guest count, city, and budget range inside custom forms.',
+    relatedLabel: 'Explore Wedding Planner Marketing',
+    relatedPath: '/wedding-planner-marketing',
+  },
+  {
+    id: 'event-artists-singers-booking-faq',
+    question: 'Can you generate bookings for live singers, artist management companies, and stage production?',
+    category: 'Social Media Marketing',
+    answer:
+      'Yes. Working with live entertainment, musical phera vocalists, and LED production brands, we convert authentic stage performance Reels into targeted Meta Ads reaching both wedding families/corporate teams directly and B2B wedding planners.',
+    relatedLabel: 'Artist & Singer Event Marketing',
+    relatedPath: '/artist-booking-event-marketing',
+  },
+  {
+    id: 'marriage-bureau-leads-faq',
+    question: 'How can marriage bureaus and matchmaking agencies get verified family leads online?',
+    category: 'Performance Marketing',
+    answer:
+      'Marriage bureaus win serious enquiries through dignified, privacy-led Meta Ads separating parent campaigns from self-registered professional campaigns—paired with discreet intake qualification (city, profile preferences, advisory membership fit) and organized CRM follow-up.',
+    relatedLabel: 'Marriage Bureau Marketing',
+    relatedPath: '/marriage-bureau-marketing',
+  },
 ];
 
 export default function FaqPage() {

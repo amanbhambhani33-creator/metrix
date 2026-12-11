@@ -134,13 +134,107 @@ async function startServer() {
     res.redirect(301, '/services/crm-sales-automation');
   });
 
+  const routeMetaFile = path.resolve(__dirname, 'public', 'route-meta.json');
+  const distRouteMetaFile = path.resolve(__dirname, 'dist', 'route-meta.json');
+  let routeMeta: Record<string, { title: string; description: string }> = {};
+  try {
+    const activeMetaFile = fs.existsSync(routeMetaFile) ? routeMetaFile : distRouteMetaFile;
+    if (fs.existsSync(activeMetaFile)) {
+      routeMeta = JSON.parse(fs.readFileSync(activeMetaFile, 'utf8')) as Record<
+        string,
+        { title: string; description: string }
+      >;
+    }
+  } catch {
+    routeMeta = {};
+  }
+
+  function escapeHtmlAttr(str: string): string {
+    return str
+      .replace(/&/g, '&amp;')
+      .replace(/"/g, '&quot;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+  }
+
+  function injectRouteSeo(html: string, reqPath: string): string {
+    const cleanPath = reqPath === '/' ? '/' : reqPath.replace(/\/+$/, '');
+    const meta = routeMeta[cleanPath];
+    if (!meta) return html;
+    const siteBase = (process.env.APP_URL || 'https://supremefinal.vercel.app').replace(/\/+$/, '');
+    const canonicalUrl = `${siteBase}${cleanPath}`;
+    const safeTitle = escapeHtmlAttr(meta.title);
+    const safeDesc = escapeHtmlAttr(meta.description);
+
+    return html
+      .replace(/<title>[\s\S]*?<\/title>/, `<title>${safeTitle}</title>`)
+      .replace(
+        /<meta\s+name="description"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta name="description" content="${safeDesc}" />`
+      )
+      .replace(
+        /<link\s+rel="canonical"\s+href="[\s\S]*?"\s*\/>/,
+        `<link rel="canonical" href="${canonicalUrl}" />`
+      )
+      .replace(
+        /<meta\s+property="og:title"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta property="og:title" content="${safeTitle}" />`
+      )
+      .replace(
+        /<meta\s+property="og:description"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta property="og:description" content="${safeDesc}" />`
+      )
+      .replace(
+        /<meta\s+property="og:url"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta property="og:url" content="${canonicalUrl}" />`
+      )
+      .replace(
+        /<meta\s+name="twitter:title"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta name="twitter:title" content="${safeTitle}" />`
+      )
+      .replace(
+        /<meta\s+name="twitter:description"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta name="twitter:description" content="${safeDesc}" />`
+      );
+  }
+
   if (!isProduction) {
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
-      appType: 'spa',
+      appType: 'custom',
     });
     app.use(vite.middlewares);
+
+    app.get('*', async (req: Request, res: Response, next) => {
+      const urlPath = req.path;
+      if (
+        urlPath.startsWith('/api/') ||
+        urlPath.startsWith('/@') ||
+        urlPath.startsWith('/src/') ||
+        urlPath.startsWith('/node_modules/') ||
+        urlPath.includes('.')
+      ) {
+        next();
+        return;
+      }
+      try {
+        const rawIndexPath = path.resolve(__dirname, 'index.html');
+        if (!fs.existsSync(rawIndexPath)) {
+          next();
+          return;
+        }
+        const rawHtml = fs.readFileSync(rawIndexPath, 'utf8');
+        const transformed = await vite.transformIndexHtml(
+          req.originalUrl,
+          injectRouteSeo(rawHtml, urlPath)
+        );
+        res.status(200).set({ 'Content-Type': 'text/html' }).end(transformed);
+      } catch (err) {
+        vite.ssrFixStacktrace(err as Error);
+        next(err);
+      }
+    });
   } else {
     const distPath = path.resolve(__dirname, 'dist');
     const indexFile = path.join(distPath, 'index.html');
@@ -159,7 +253,8 @@ async function startServer() {
         return;
       }
       if (fs.existsSync(indexFile)) {
-        res.sendFile(indexFile);
+        const rawHtml = fs.readFileSync(indexFile, 'utf8');
+        res.type('html').send(injectRouteSeo(rawHtml, req.path));
       } else {
         res.status(500).send('Application build not found.');
       }

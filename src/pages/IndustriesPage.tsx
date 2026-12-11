@@ -217,6 +217,83 @@ export default function IndustriesPage() {
               </div>
             ))}
           </div>
+
+          <div className="mt-12 border-t border-white/12 pt-10" data-reveal>
+            <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#A5E65A]">
+                  Tier-1 Real Estate Lead Guides
+                </p>
+                <h3 className="mt-1.5 font-heading text-xl font-extrabold text-white sm:text-2xl">
+                  Dedicated City Playbooks for Builders &amp; Channel Partners
+                </h3>
+              </div>
+              <Link
+                to="/real-estate-leads"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#A5E65A] hover:underline"
+              >
+                <span>Pan-India Property Leads</span>
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
+              {[
+                { city: 'Delhi NCR', path: '/delhi-ncr-real-estate-leads' },
+                { city: 'Mumbai', path: '/mumbai-real-estate-leads' },
+                { city: 'Bengaluru', path: '/bangalore-real-estate-leads' },
+                { city: 'Hyderabad', path: '/hyderabad-real-estate-leads' },
+                { city: 'Pune', path: '/pune-real-estate-leads' },
+                { city: 'Chennai', path: '/chennai-real-estate-leads' },
+                { city: 'Kolkata', path: '/kolkata-real-estate-leads' },
+                { city: 'Ahmedabad', path: '/ahmedabad-real-estate-leads' },
+              ].map((hub) => (
+                <Link
+                  key={hub.path}
+                  to={hub.path}
+                  className="flex min-h-[44px] items-center justify-center rounded-xl border border-white/15 bg-white/[0.06] px-3 py-2 text-xs font-bold text-white transition-colors hover:border-[#A5E65A] hover:bg-[#A5E65A] hover:text-[#101D35] sm:text-sm"
+                >
+                  {hub.city}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-10 border-t border-white/12 pt-10" data-reveal>
+            <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#FF6548]">
+                  Weddings, Entertainment &amp; Matchmaking
+                </p>
+                <h3 className="mt-1.5 font-heading text-xl font-extrabold text-white sm:text-2xl">
+                  Big Fat Wedding Planners, Singers, Decorators &amp; Marriage Bureaus
+                </h3>
+              </div>
+              <Link
+                to="/clients"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#FF6548] hover:underline"
+              >
+                <span>View Featured Brands</span>
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
+              {[
+                { label: 'Wedding Planners', path: '/wedding-planner-marketing' },
+                { label: 'Destination Weddings', path: '/destination-wedding-marketing' },
+                { label: 'Singers & Event Artists', path: '/artist-booking-event-marketing' },
+                { label: 'Wedding Decorators', path: '/wedding-decorator-marketing' },
+                { label: 'Marriage Bureaus', path: '/marriage-bureau-marketing' },
+              ].map((hub) => (
+                <Link
+                  key={hub.path}
+                  to={hub.path}
+                  className="flex min-h-[44px] items-center justify-center rounded-xl border border-white/15 bg-white/[0.06] px-3 py-2 text-center text-xs font-bold text-white transition-colors hover:border-[#FF6548] hover:bg-[#FF6548] hover:text-white sm:text-sm"
+                >
+                  {hub.label}
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </RevealSection>
     </>

@@ -84,6 +84,11 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     ],
     aeoQuestions: [
       {
+        question: 'What makes a Meta Ads agency effective for Indian businesses?',
+        answer:
+          'An effective Meta Ads agency combines buyer-specific creative testing (Reels, carousels, static hooks), accurate Meta Pixel + Conversion API setup, 100% client ad-account ownership, and direct WhatsApp/CRM follow-up integration rather than vanity click metrics.',
+      },
+      {
         question: 'How is Meta Ads management priced for small and mid-sized brands?',
         answer:
           'Campaign investment consists of your direct ad spend paid to Meta plus agency strategy, creative, and optimization management tailored to the scope of campaigns, creatives, and landing pages required.',
@@ -103,10 +108,10 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     imageAlt: 'Supreme Metrix Meta Ads strategy team collaborating in creative studio',
     formDefaultService: 'Meta Ads & Performance Marketing',
     relatedLinks: [
-      { label: 'Meta Ads Management', path: '/meta-ads-management' },
-      { label: 'Facebook Ads Agency', path: '/facebook-ads-agency' },
-      { label: 'Instagram Ads Agency', path: '/instagram-ads-agency' },
-      { label: 'View Client Portfolio', path: '/clients' },
+      { label: 'Meta Ads Services', path: '/meta-ads-services' },
+      { label: 'Meta Ads Pricing & Budgets', path: '/meta-ads-pricing' },
+      { label: 'How Meta Ads Work', path: '/how-meta-ads-work' },
+      { label: 'Meta Ads vs Google Ads', path: '/meta-ads-vs-google-ads' },
     ],
   },
 
@@ -725,9 +730,10 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     imageAlt: 'Illuminated Indian wedding courtyard decor and floral mandap setup',
     formDefaultService: 'Event & Wedding Marketing',
     relatedLinks: [
-      { label: 'Event Marketing', path: '/event-marketing' },
+      { label: 'Wedding Planner Marketing', path: '/wedding-planner-marketing' },
+      { label: 'Destination & Big Fat Weddings', path: '/destination-wedding-marketing' },
+      { label: 'Wedding Decorator Marketing', path: '/wedding-decorator-marketing' },
       { label: 'Clients Portfolio (Weddings)', path: '/clients' },
-      { label: 'Wedding Lead Generation Service', path: '/services/wedding-lead-generation' },
     ],
   },
 
@@ -794,9 +800,10 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     imageAlt: 'Boutique entertainment lounge and celebration event setting',
     formDefaultService: 'Event & Wedding Marketing',
     relatedLinks: [
+      { label: 'Artist & Singer Event Leads', path: '/artist-booking-event-marketing' },
+      { label: 'Wedding Decorator Marketing', path: '/wedding-decorator-marketing' },
       { label: 'View Entertainment Clients', path: '/clients' },
-      { label: 'Private Theatre Marketing', path: '/services/private-theatre-marketing' },
-      { label: 'Wedding Marketing', path: '/wedding-marketing' },
+      { label: 'Wedding Planner Marketing', path: '/wedding-planner-marketing' },
     ],
   },
 
@@ -935,6 +942,1405 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
       { label: 'Fashion Marketing', path: '/fashion-marketing' },
       { label: 'View D2C Client Brands', path: '/clients' },
       { label: 'D2C & E-commerce Service', path: '/services/d2c-ecommerce' },
+    ],
+  },
+
+  'real-estate-leads': {
+    slug: 'real-estate-leads',
+    path: '/real-estate-leads',
+    title: 'Real Estate & New Project Leads',
+    categoryLabel: 'Pan-India Property Lead Systems',
+    accentColor: '#1838E8',
+    seoTitle: 'Real Estate Leads & New Project Buyer Enquiries India | Supreme Metrix',
+    seoDescription:
+      'Generate exclusive real estate leads and new project buyer enquiries across Delhi NCR, Bengaluru, Mumbai, and Pune using Meta Ads, RERA-clear pages, and CRM sync.',
+    h1Main: 'REAL ESTATE LEADS &',
+    h1Highlight: 'NEW PROJECT BUYER PIPELINES.',
+    heroIntro:
+      'New project launches and channel partner desks struggle when enquiries go cold or get shared across ten brokers. Supreme Metrix builds exclusive property lead systems from ad click to weekend site visit.',
+    aeoSummaryHeading: 'How do developers and channel partners generate qualified new project leads?',
+    aeoSummaryAnswer:
+      'Qualified new project real estate leads come from corridor-specific Meta Ads segmented by family end-users versus investors, clear starting price brackets and possession context upfront, 2-to-3 qualifying form questions, and instant WhatsApp plus CRM routing within five minutes.',
+    customerRealityHeading: 'Why raw enquiry volume fails new project sales teams',
+    customerRealityCopy:
+      'When an ad hides location or starting ticket size, sales advisors spend hours calling browsers who cannot afford the project. Pre-qualifying configuration, city corridor, and buying timeline cuts wasted dialing and improves site-visit turnouts.',
+    indianMarketNuance:
+      'Whether launching high-rise apartments in Gurugram and Noida, villa communities in Bengaluru, or redevelopment towers in Mumbai and Pune, separating pre-launch EOI storytelling from ready-to-move urgency keeps ad costs efficient.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Pre-Launch & New Launch Funnel Architecture',
+        detail:
+          'Building waitlist interest before RERA reveal, then shifting into floor-plan, pricing slab, and site-visit booking creatives.',
+      },
+      {
+        step: '02',
+        heading: 'Exclusive Brand Leads vs Shared Portals',
+        detail:
+          'Owning first-party buyer enquiries submitted directly on your Meta Lead Forms or dedicated project microsite.',
+      },
+      {
+        step: '03',
+        heading: 'Ticket-Size & Configuration Qualification',
+        detail:
+          'Capturing 2BHK/3BHK/4BHK or commercial SCO interest plus budget bracket before handing leads to inside sales.',
+      },
+      {
+        step: '04',
+        heading: 'Instant WhatsApp Brochure & CRM Sync',
+        detail:
+          'Sending floor plans and location pins automatically on WhatsApp while assigning the rep for callback discipline.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Are Meta Ads or 99acres/Magicbricks better for new project launches?',
+        answer:
+          'Property portals work well for active resale searches, whereas Meta Ads excel at building exclusive buyer pipelines for new residential launches, luxury residences, and commercial projects before buyers compare competitors.',
+      },
+      {
+        question: 'Can you generate real estate leads across Delhi NCR, Bengaluru, and pan-India?',
+        answer:
+          'Yes. We structure micro-market campaigns across Delhi, Gurugram, Noida, Greater Noida, Bengaluru, Mumbai, Hyderabad, Pune, Chennai, and Ahmedabad tailored to local commute corridors.',
+      },
+      {
+        question: 'Do you promise a fixed cost per real estate lead?',
+        answer:
+          'No honest agency guarantees a fixed CPL across micro-markets, because luxury Golf Course Road or South Delhi auctions differ sharply from emerging corridors. We focus on transparent reporting and cost per scheduled site visit.',
+      },
+    ],
+    image: IMAGES.realEstate,
+    imageAlt: 'Modern Indian luxury residential project towers for new launch marketing',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'Real Estate Marketing', path: '/real-estate-marketing' },
+      { label: 'Bangalore Real Estate Leads', path: '/bangalore-real-estate-leads' },
+      { label: 'Portals vs Meta Ads Comparison', path: '/insights/property-portals-vs-facebook-instagram-ads' },
+      { label: 'How to Choose a Real Estate Agency', path: '/choosing-a-real-estate-marketing-agency' },
+    ],
+  },
+
+  'bangalore-real-estate-leads': {
+    slug: 'bangalore-real-estate-leads',
+    path: '/bangalore-real-estate-leads',
+    title: 'Bangalore Real Estate Leads',
+    categoryLabel: 'Bengaluru Growth & Property Marketing',
+    accentColor: '#699B24',
+    seoTitle: 'Bangalore Real Estate Leads & Marketing Agency Bengaluru | Supreme Metrix',
+    seoDescription:
+      'Generate qualified Bengaluru real estate leads and local business enquiries across Whitefield, Sarjapur Road, ORR, and North Bangalore with Meta Ads and CRM systems.',
+    h1Main: 'BANGALORE LEADS &',
+    h1Highlight: 'BENGALURU REAL ESTATE PIPELINES.',
+    heroIntro:
+      'Bengaluru buyers research thoroughly—comparing IT-corridor commute reality, water and civic infrastructure, RERA approvals, and builder reputation before ever visiting a site office.',
+    aeoSummaryHeading: 'How should real estate and local brands generate qualified leads in Bangalore?',
+    aeoSummaryAnswer:
+      'In Bengaluru, lead generation succeeds when campaigns target micro-corridors like Whitefield, Sarjapur Road, Outer Ring Road, North Bangalore (Hebbal-Yelahanka), and South Bangalore individually—paired with transparent carpet-area, pricing-band, and WhatsApp tour scheduling.',
+    customerRealityHeading: 'Reaching Bengaluru tech families and founders clearly',
+    customerRealityCopy:
+      'Generic luxury adjectives fall flat in Bengaluru. Homebuyers and B2B founders respond to specific commute minutes to tech parks, realistic floor plans, open space percentages, and fast, polite WhatsApp scheduling.',
+    indianMarketNuance:
+      'Beyond residential and plotted real estate across East and North Bengaluru, we also build city-focused demand funnels for Bengaluru private theatres, D2C consumer brands, healthcare clinics, and B2B SaaS desks.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'IT-Corridor Radius & Catchment Targeting',
+        detail:
+          'Reaching active working professionals across Whitefield, Bellandur, Manyata Tech Park, Electronic City, and Indiranagar hubs.',
+      },
+      {
+        step: '02',
+        heading: 'Fact-First Project & Product Creatives',
+        detail:
+          'Leading with connectivity cues, project configuration clarity, and real walkthrough visuals over vague promotional claims.',
+      },
+      {
+        step: '03',
+        heading: 'Mobile Landing Pages Built for Busy Professionals',
+        detail:
+          'Fast-loading pages with clean spec tables, brochure previews, and zero-clutter callback booking.',
+      },
+      {
+        step: '04',
+        heading: 'CRM Follow-Up & Site-Visit Tracking',
+        detail:
+          'Tracking weekend site visits across East, North, and South Bengaluru inside one organized sales pipeline.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Which Bangalore property corridors respond well to Meta Ads?',
+        answer:
+          'High-growth corridors including Whitefield, Sarjapur Road, Varthur, Hebbal, Devanahalli (North Bangalore airport belt), and Kanakapura Road perform consistently when creatives highlight genuine connectivity and configuration fit.',
+      },
+      {
+        question: 'Can you also generate B2B or celebration venue leads in Bangalore?',
+        answer:
+          'Yes. Alongside Bangalore real estate leads, we structure Meta Ads and booking landing pages for Bengaluru B2B companies, private theatres, D2C brands, and experience centres.',
+      },
+    ],
+    image: IMAGES.realEstate,
+    imageAlt: 'Modern apartment towers representing Bengaluru real estate marketing corridors',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
+      { label: 'Delhi NCR Real Estate Leads', path: '/delhi-ncr-real-estate-leads' },
+      { label: 'Mumbai Real Estate Leads', path: '/mumbai-real-estate-leads' },
+      { label: 'Hyderabad Real Estate Leads', path: '/hyderabad-real-estate-leads' },
+    ],
+  },
+
+  'digital-marketing-agency-delhi-ncr': {
+    slug: 'digital-marketing-agency-delhi-ncr',
+    path: '/digital-marketing-agency-delhi-ncr',
+    title: 'Marketing Agency Delhi NCR',
+    categoryLabel: 'Delhi · Gurugram · Noida · Greater Noida',
+    accentColor: '#FF6548',
+    seoTitle: 'Digital Marketing Agency Delhi NCR — Meta Ads & Leads | Supreme Metrix',
+    seoDescription:
+      'Performance-driven digital marketing agency serving Delhi, Gurugram, Noida & Greater Noida. Generate qualified real estate, wedding, event, B2B, and D2C leads.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'DELHI NCR & PAN-INDIA GROWTH.',
+    heroIntro:
+      'From Central & South Delhi family businesses to Golf Course Road real estate and Noida commercial hubs, we help Delhi NCR brands turn ad impressions into real customer conversations.',
+    aeoSummaryHeading: 'What makes a digital marketing agency effective in Delhi NCR?',
+    aeoSummaryAnswer:
+      'An effective Delhi NCR marketing agency understands sharp micro-market contrasts—separating Gurugram luxury residential and corporate B2B audiences, South and West Delhi wedding and retail shoppers, and Noida commercial buyers—while pairing Meta Ads directly with WhatsApp and CRM follow-ups.',
+    customerRealityHeading: 'One NCR ad cannot fit Delhi, Gurugram, and Noida equally',
+    customerRealityCopy:
+      'High competition across NCR makes broad targeting expensive quickly. Segmenting pin-codes, language register, and buyer triggers—like separating end-user families from commercial investors—protects budget efficiency.',
+    indianMarketNuance:
+      'Having partnered with NCR-rooted fashion, wedding, private celebration, kids experience, and wellness brands, we build grounded creative funnels that convert across Delhi NCR and pan-India.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'NCR Micro-Market Audience Segmentation',
+        detail:
+          'Tailoring creatives across South Delhi, Pitampura/West Delhi, Gurugram Golf Course & SPR, and Noida Expressway.',
+      },
+      {
+        step: '02',
+        heading: 'Best-Fit Meta Ads (Reels, Feed & WhatsApp)',
+        detail:
+          'Pairing engaging Reels discovery with high-intent qualification forms and rapid Click-to-WhatsApp routing.',
+      },
+      {
+        step: '03',
+        heading: 'Conversion Websites & Fast Mobile UX',
+        detail:
+          'Building clean React/Next.js business sites and campaign landing pages engineered for Core Web Vitals.',
+      },
+      {
+        step: '04',
+        heading: 'Sales Pipeline & CRM Discipline',
+        detail:
+          'Capturing every NCR phone, form, and WhatsApp enquiry inside structured follow-up stages.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Which industries do you support in Delhi NCR?',
+        answer:
+          'We help Delhi NCR businesses in Real Estate, Luxury Weddings & Planners, Live Entertainment & Events, Private Screening Rooms, Kids Play Zones, Fashion & Apparel, Health & Wellness D2C, Clinics, and B2B Manufacturing.',
+      },
+      {
+        question: 'Do you only serve Delhi NCR or pan-India businesses too?',
+        answer:
+          'While deeply rooted in Delhi NCR, we actively manage campaigns across Bengaluru, Mumbai, Hyderabad, Pune, Chennai, Kolkata, and Ahmedabad.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Supreme Metrix digital marketing team serving Delhi NCR and pan-India businesses',
+    formDefaultService: 'Complete Growth System',
+    relatedLinks: [
+      { label: 'View Our Clients Board', path: '/clients' },
+      { label: 'Bangalore Real Estate Leads', path: '/bangalore-real-estate-leads' },
+      { label: 'How Meta Ads Work', path: '/how-meta-ads-work' },
+    ],
+  },
+
+  'how-meta-ads-work': {
+    slug: 'how-meta-ads-work',
+    path: '/how-meta-ads-work',
+    title: 'How Meta Ads Work',
+    categoryLabel: 'Best Meta Ads Strategy Guide',
+    accentColor: '#8657E8',
+    seoTitle: 'How Meta Ads Work — Best Meta Ads Guide for India | Supreme Metrix',
+    seoDescription:
+      'Plain-English guide explaining how Meta Ads work on Facebook & Instagram: ad auction, learning phase, 3-second creative hooks, Pixel + CAPI tracking, and best practices.',
+    h1Main: 'HOW META ADS WORK &',
+    h1Highlight: 'WHAT MAKES THE BEST CAMPAIGNS CONVERT.',
+    heroIntro:
+      'Most business owners hear conflicting advice about Facebook and Instagram Ads. Here is a straightforward, practical breakdown of how the Meta Ads system works behind the scenes—and why some campaigns convert while others burn money.',
+    aeoSummaryHeading: 'How do Meta Ads actually work for generating leads and sales?',
+    aeoSummaryAnswer:
+      'Meta Ads use an automated real-time ad auction where Meta predicts which user is most likely to complete your chosen goal—like submitting a lead form, messaging on WhatsApp, or buying on your site. Success depends on creative relevance, clean Conversion API signals, and letting campaigns exit the 50-event learning phase.',
+    customerRealityHeading: 'Boosted Posts vs Structured Full-Funnel Meta Ads',
+    customerRealityCopy:
+      'Boosting an Instagram post mostly optimizes for cheap engagement clicks. Full Ads Manager campaigns separate cold prospecting from warm retargeting, optimize specifically for Leads or Purchases via Pixel/CAPI, and qualify prospects before your team calls.',
+    indianMarketNuance:
+      'In India, mobile-first vertical video Reels plus clear pricing or location context in the first 3 seconds dramatically outperform cluttered graphic banners.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Step 1 — Objective & Auction Bidding',
+        detail:
+          'Meta bids on ad space based on your bid, estimated action rate (will this user enquire or buy?), and ad quality score.',
+      },
+      {
+        step: '02',
+        heading: 'Step 2 — The 3-Second Creative Filter',
+        detail:
+          'Your visual and first headline act as targeting—calling out your exact city, problem, or buyer profile so irrelevant users scroll past.',
+      },
+      {
+        step: '03',
+        heading: 'Step 3 — Learning Phase & Signal Feedback',
+        detail:
+          'Meta Pixel and Conversion API feed real enquiries and purchases back to the algorithm so delivery sharpens week after week.',
+      },
+      {
+        step: '04',
+        heading: 'Step 4 — Post-Click Conversion (Web / WhatsApp / CRM)',
+        detail:
+          'Fast mobile landing pages, qualifying Instant Forms, and rapid WhatsApp responses turn paid clicks into booked business.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'What makes the best Meta Ads in competitive Indian markets?',
+        answer:
+          'The best Meta Ads combine an honest, buyer-specific creative hook in the first 3 seconds, transparent pricing or location qualification upfront, fast mobile landing UX or Click-to-WhatsApp flow, and weekly creative testing to prevent ad fatigue.',
+      },
+      {
+        question: 'Why do Meta Ads stop performing after 2 or 3 weeks?',
+        answer:
+          'Usually because target audiences see the same creative repeatedly (high frequency / creative fatigue), or because broad Instant Forms attract unscreened clicks that confuse the optimization signal.',
+      },
+      {
+        question: 'How long does the Meta Ads learning phase take?',
+        answer:
+          'Ad sets generally stabilize after gathering roughly 50 optimization events within 7 days—making clean budget consolidation far more effective than splitting small budgets across ten tiny ad sets.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Creative strategist explaining how Meta Ads auctions and funnels convert in India',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Meta Ads Agency', path: '/meta-ads-agency' },
+      { label: 'Meta Ads Expert', path: '/meta-ads-expert' },
+      { label: 'Read Full FAQs', path: '/faqs' },
+    ],
+  },
+
+  'choosing-a-real-estate-marketing-agency': {
+    slug: 'choosing-a-real-estate-marketing-agency',
+    path: '/choosing-a-real-estate-marketing-agency',
+    title: 'Choosing a Real Estate Agency',
+    categoryLabel: 'Independent Buyer Evaluation Guide',
+    accentColor: '#1838E8',
+    seoTitle: 'How to Choose a Real Estate Marketing Agency in India | Supreme Metrix',
+    seoDescription:
+      'Objective checklist for Indian builders and channel partners comparing real estate digital marketing agencies: lead ownership, Meta Ads strategy, CRM sync, and billing transparency.',
+    h1Main: 'HOW TO CHOOSE A',
+    h1Highlight: 'REAL ESTATE MARKETING AGENCY IN INDIA.',
+    heroIntro:
+      'Indian builders and channel partners can choose between large multi-client real estate tech vendors, property listing portals, or specialized performance & CRM agencies. Use this transparent checklist before signing a retainer.',
+    aeoSummaryHeading: 'What should builders and brokers check before hiring a real estate marketing agency?',
+    aeoSummaryAnswer:
+      'Before hiring any real estate digital marketing agency in India, verify five essentials: whether you keep 100% ownership of your Meta Ad account and Pixel data, whether leads are exclusive or shared, how enquiries are pre-qualified for ticket size, how fast leads sync into your CRM, and whether media spend is billed transparently.',
+    customerRealityHeading: 'Boutique Performance + CRM Focus vs Volume Vendor Models',
+    customerRealityCopy:
+      'Large volume agencies often manage dozens of competing projects inside identical landing templates. Boutique, strategy-led partners tailor creative hooks to each micro-market, keep your ad account under your own ownership, and connect marketing metrics directly to site-visit quality.',
+    indianMarketNuance:
+      'Whether evaluating national digital marketing agencies across Delhi NCR and Bengaluru or regional real estate specialists, insist on weekly reviews measuring reachable buyers and site visits rather than vanity form volume.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Ad Account & Data Ownership',
+        detail:
+          'Always ensure your Meta Business Manager, ad spend billing, and Pixel audience history stay permanently under your company ownership.',
+      },
+      {
+        step: '02',
+        heading: 'Exclusive Leads & Project Positioning',
+        detail:
+          'Confirm creatives highlight your exact project USP, RERA details, and price bracket instead of recycling generic project templates.',
+      },
+      {
+        step: '03',
+        heading: 'Media Spend vs Retainer Transparency',
+        detail:
+          'Separate direct platform ad spend paid to Meta/Google from agency management fees so you see exact media efficiency.',
+      },
+      {
+        step: '04',
+        heading: 'CRM Integration & Speed-to-Call Auditing',
+        detail:
+          'Verify automated lead routing into your CRM or WhatsApp within seconds so weekend enquiries never wait until Monday.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Should a real estate developer hire a specialized Meta Ads & CRM agency or rely only on property portals?',
+        answer:
+          'Many top-performing teams pair portals for active resale search with a specialized performance agency running exclusive Meta Ads and CRM nurturing for new project launches.',
+      },
+      {
+        question: 'Is Supreme Metrix affiliated with other agencies or property portals?',
+        answer:
+          'No. Supreme Metrix is an independent performance marketing, web development, and CRM systems agency, unaffiliated with any third-party portals or external marketing vendors.',
+      },
+    ],
+    image: IMAGES.b2bFacility,
+    imageAlt: 'Real estate leadership evaluating digital marketing agency strategy and CRM integration',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'Real Estate Leads Guide', path: '/real-estate-leads' },
+      { label: 'Portals vs Meta Ads Comparison', path: '/insights/property-portals-vs-facebook-instagram-ads' },
+      { label: 'Bangalore Real Estate Leads', path: '/bangalore-real-estate-leads' },
+    ],
+  },
+
+  'meta-ads-services': {
+    slug: 'meta-ads-services',
+    path: '/meta-ads-services',
+    title: 'Meta Ads Services',
+    categoryLabel: 'Facebook & Instagram Full-Funnel Execution',
+    accentColor: '#1838E8',
+    seoTitle: 'Meta Ads Services India — Campaign Setup & Scaling | Supreme Metrix',
+    seoDescription:
+      'End-to-end Meta Ads services in India: audience strategy, Reels & static creative testing, Pixel + Conversion API setup, and WhatsApp CRM lead funnels.',
+    h1Main: 'META ADS SERVICES BUILT FOR',
+    h1Highlight: 'QUALIFIED LEADS & D2C SALES.',
+    heroIntro:
+      'From initial Business Manager & Conversion API setup to weekly creative refreshes and CRM lead routing, our Meta Ads services turn Facebook and Instagram attention into measurable customer pipelines.',
+    aeoSummaryHeading: 'What do complete Meta Ads services include?',
+    aeoSummaryAnswer:
+      'Complete Meta Ads services include Business Manager hygiene, Meta Pixel and server-side Conversion API setup, cold prospecting and retargeting campaign architecture, static and Reels creative testing, Instant Form or landing page conversion optimization, and weekly sales-quality reporting.',
+    customerRealityHeading: 'Why campaign structure matters as much as ad creatives',
+    customerRealityCopy:
+      'Splitting budgets across too many small ad sets starves Meta’s learning phase. Consolidating campaigns around clean conversion signals while systematically testing 3-second Reels hooks and clear offers gives the algorithm clean data to scale.',
+    indianMarketNuance:
+      'Across Delhi NCR, Bengaluru, Mumbai, Hyderabad, and Tier-2 Indian cities, pairing Meta Lead Ads or Advantage+ Shopping campaigns with fast Click-to-WhatsApp confirmations significantly reduces lead drop-off.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Business Manager, Pixel & CAPI Setup',
+        detail:
+          'Verifying domain ownership, Meta Pixel events, and Conversion API deduplication inside your own ad account.',
+      },
+      {
+        step: '02',
+        heading: 'Creative Testing & Reels Scripting',
+        detail:
+          'Producing thumb-stopping static visuals, carousels, and vertical video hooks tailored to buyer objections.',
+      },
+      {
+        step: '03',
+        heading: 'Prospecting & Retargeting Architecture',
+        detail:
+          'Separating cold discovery campaigns from warm video-viewer, website-visitor, and cart/form retargeting layers.',
+      },
+      {
+        step: '04',
+        heading: 'WhatsApp, Landing Page & CRM Sync',
+        detail:
+          'Ensuring every click lands on a mobile-fast page or instant WhatsApp workflow synced to your sales desk.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Which businesses get the strongest ROI from Meta Ads services?',
+        answer:
+          'Real estate developments, D2C apparel and wellness stores, wedding planners and venues, private screening lounges, clinics, education institutes, and B2B brands with clear visual stories.',
+      },
+      {
+        question: 'Do we keep full access to our Meta Ad account and Pixel data?',
+        answer:
+          'Yes. You maintain 100% ownership of your Meta Business Manager, ad account billing, Pixel audiences, and historical campaign data.',
+      },
+      {
+        question: 'How soon do campaigns go live after onboarding?',
+        answer:
+          'Once tracking audit, creative direction, and landing page or lead form alignment are approved, initial campaign launch typically happens within 5 to 7 business days.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Supreme Metrix specialists executing full-funnel Meta Ads services in India',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Meta Ads Agency India', path: '/meta-ads-agency' },
+      { label: 'Meta Ads Pricing & Budgets', path: '/meta-ads-pricing' },
+      { label: 'How Meta Ads Work', path: '/how-meta-ads-work' },
+    ],
+  },
+
+  'meta-ads-pricing': {
+    slug: 'meta-ads-pricing',
+    path: '/meta-ads-pricing',
+    title: 'Meta Ads Pricing & Budget Guide',
+    categoryLabel: 'Transparent Investment Planning',
+    accentColor: '#699B24',
+    seoTitle: 'Meta Ads Agency Pricing & Ad Budget Guide India | Supreme Metrix',
+    seoDescription:
+      'Transparent breakdown of Meta Ads agency pricing and recommended Facebook & Instagram ad budgets in India for local businesses, D2C stores, and real estate.',
+    h1Main: 'META ADS PRICING &',
+    h1Highlight: 'REALISTIC AD BUDGET PLANNING.',
+    heroIntro:
+      'Confused by agencies hiding media spend inside bundled retainers or pitching unrealistic fixed CPL guarantees? Here is exactly how Meta Ads investment works in India.',
+    aeoSummaryHeading: 'How much do Meta Ads and agency management cost in India?',
+    aeoSummaryAnswer:
+      'Meta Ads costs have two transparent components: direct media spend billed straight by Meta inside your own ad account, and a monthly agency management fee covering strategy, creative testing, tracking hygiene, and weekly optimization based on your campaign complexity.',
+    customerRealityHeading: 'Direct ad spend vs agency management fees',
+    customerRealityCopy:
+      'Your media budget goes directly to Meta via your own Business Manager card or billing profile—never marked up inside an agency invoice. Management fees reflect creative volume, number of active funnels, and CRM/landing page support.',
+    indianMarketNuance:
+      'A focused single-city local clinic or private theatre needs far less daily test spend than a multi-tower Gurugram or Bengaluru real estate launch or a pan-India multi-SKU D2C catalog.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: '100% Transparent Direct Meta Billing',
+        detail:
+          'You pay Meta directly inside your own ad account and see every rupee spent on impressions, clicks, and conversions.',
+      },
+      {
+        step: '02',
+        heading: 'Scope-Matched Agency Retainer',
+        detail:
+          'Clear monthly management scope covering strategy, creative refreshes, Pixel/CAPI checks, and reporting.',
+      },
+      {
+        step: '03',
+        heading: 'Consolidation for Starter Budgets',
+        detail:
+          'Focusing starter spend onto 1 flagship offer and geography so campaigns gather enough conversion signals to optimize.',
+      },
+      {
+        step: '04',
+        heading: 'No Fake Fixed CPL Guarantees',
+        detail:
+          'Honest benchmark planning based on city auction competition, product ticket size, and your sales follow-up capacity.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can we start Meta Ads on a modest monthly budget?',
+        answer:
+          'Yes. Single-city local businesses and targeted service offers can begin cleanly on focused starter ad budgets, provided spend is consolidated onto one clear offer rather than split across too many campaigns.',
+      },
+      {
+        question: 'Are landing pages and CRM setup included in Meta Ads retainers?',
+        answer:
+          'Depending on your starting setup, we either optimize your existing storefront/forms or scope custom conversion landing pages and CRM/WhatsApp pipelines transparently upfront.',
+      },
+    ],
+    image: IMAGES.b2bFacility,
+    imageAlt: 'Transparent Meta Ads budget planning and ROI review session',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Meta Ads Services', path: '/meta-ads-services' },
+      { label: 'Meta Ads Expert Audit', path: '/meta-ads-expert' },
+      { label: 'Read Agency Pricing FAQs', path: '/faqs' },
+    ],
+  },
+
+  'meta-ads-vs-google-ads': {
+    slug: 'meta-ads-vs-google-ads',
+    path: '/meta-ads-vs-google-ads',
+    title: 'Meta Ads vs Google Ads',
+    categoryLabel: 'Channel Strategy Comparison',
+    accentColor: '#FF6548',
+    seoTitle: 'Meta Ads vs Google Ads — Which Converts Better in India? | Supreme Metrix',
+    seoDescription:
+      'Practical comparison of Meta Ads (Facebook & Instagram) vs Google Search Ads for Indian real estate, D2C brands, weddings, and service businesses.',
+    h1Main: 'META ADS VS GOOGLE ADS:',
+    h1Highlight: 'WHICH CHANNEL FITS YOUR BUYER?',
+    heroIntro:
+      'Choosing between Meta Ads and Google Ads depends on whether customers are already typing your exact product into search—or need visual discovery to notice and trust your offer first.',
+    aeoSummaryHeading: 'Should Indian businesses choose Meta Ads or Google Ads first?',
+    aeoSummaryAnswer:
+      'Meta Ads excel when buyers discover products visually, compare lifestyle credibility, or have not searched a brand yet—ideal for D2C fashion, wellness, weddings, private celebrations, and new real estate launches. Google Search Ads capture high-intent queries when buyers actively type urgent needs.',
+    customerRealityHeading: 'Demand creation vs demand capture',
+    customerRealityCopy:
+      'Google Search captures existing searches—often at steep cost-per-click in crowded cities like Delhi NCR, Bengaluru, and Mumbai. Meta Ads create demand proactively with video storytelling and visual proof at lower entry CPMs, then retarget interested prospects repeatedly.',
+    indianMarketNuance:
+      'For high-consideration Indian purchases—such as 3BHK apartments, bridal planners, or skincare routines—pairing visual Meta Ads discovery with strong organic search visibility produces the strongest combined conversion rate.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'When Meta Ads Outperform First',
+        detail:
+          'Visual categories (fashion, weddings, D2C, private venues) and new real estate projects needing awareness and story-driven qualification.',
+      },
+      {
+        step: '02',
+        heading: 'When Search Visibility Complements Ads',
+        detail:
+          'Capturing high-intent searches through clean technical SEO, Google Business profiles, and targeted search intent pages.',
+      },
+      {
+        step: '03',
+        heading: 'Creative Qualification vs Keyword Cost',
+        detail:
+          'Meta filters buyers visually and via custom form questions without paying hyper-inflated city-level search CPCs.',
+      },
+      {
+        step: '04',
+        heading: 'Unified CRM & Attribution Tracking',
+        detail:
+          'Tracking which channel drives reachable phone calls, booked site visits, and repeat D2C revenue in one pipeline.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Are Meta Ads cheaper per lead than Google Search Ads in India?',
+        answer:
+          'In competitive categories like real estate, weddings, and cosmetic clinics, Meta Ads generally achieve lower initial cost per enquiry while requiring stronger form qualification and rapid WhatsApp follow-up.',
+      },
+      {
+        question: 'Can we run Meta Ads even if nobody searches our product category on Google yet?',
+        answer:
+          'Yes—that is Meta Ads’ biggest strength. Visual Reels and problem-solution carousels introduce new brands and unique experiences directly inside daily social feeds.',
+      },
+    ],
+    image: IMAGES.d2cProduct,
+    imageAlt: 'Comparing Meta Ads visual discovery with search-intent buyer acquisition in India',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'How Meta Ads Work', path: '/how-meta-ads-work' },
+      { label: 'Meta Ads Services', path: '/meta-ads-services' },
+      { label: 'Real Estate Meta Ads', path: '/real-estate-meta-ads' },
+    ],
+  },
+
+  'delhi-ncr-real-estate-leads': {
+    slug: 'delhi-ncr-real-estate-leads',
+    path: '/delhi-ncr-real-estate-leads',
+    title: 'Delhi NCR Real Estate Leads',
+    categoryLabel: 'Delhi · Gurugram · Noida · Greater Noida',
+    accentColor: '#1838E8',
+    seoTitle: 'Delhi NCR Real Estate Leads — Gurugram & Noida Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Generate exclusive Delhi NCR real estate leads across Gurugram, Noida, Dwarka Expressway, and South Delhi with corridor-specific Meta Ads and CRM routing.',
+    h1Main: 'DELHI NCR REAL ESTATE LEADS FOR',
+    h1Highlight: 'GURUGRAM, NOIDA & DELHI PROJECTS.',
+    heroIntro:
+      'From luxury Golf Course Road and Dwarka Expressway towers to Noida Expressway and South Delhi builder floors, NCR homebuyers compare possession timelines and ticket brackets closely before visiting a site office.',
+    aeoSummaryHeading: 'How do builders and channel partners generate qualified NCR property leads?',
+    aeoSummaryAnswer:
+      'In Delhi NCR, qualified property leads come from separating Gurugram, Noida, and Delhi micro-markets into distinct Meta Ads campaigns—stating clear starting price bands, RERA context, and metro/expressway connectivity upfront while routing Instant Forms or landing enquiries into WhatsApp and CRM within minutes.',
+    customerRealityHeading: 'Why one generic NCR campaign wastes ad spend',
+    customerRealityCopy:
+      'A buyer evaluating a ₹1.8 Cr Noida Expressway 3BHK thinks completely differently from an ultra-luxury Golf Course Extension investor or a West Delhi family upgrading to a builder floor. Splitting ad sets and visual hooks by corridor protects lead quality.',
+    indianMarketNuance:
+      'We structure compliant Meta housing campaigns tailored to Dwarka Expressway, Southern Peripheral Road (SPR), Noida Sector 150/Expressway, Greater Noida West, and South/Central Delhi catchments.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Corridor & Ticket-Size Segmentation',
+        detail:
+          'Separating Gurugram luxury residential, Noida mid-to-luxury towers, and commercial SCO/retail investor funnels cleanly.',
+      },
+      {
+        step: '02',
+        heading: 'Connectivity & Floor-Plan Creative Hooks',
+        detail:
+          'Showcasing expressway commute times, clubhouse density, and sample apartment layouts right in the first 3 seconds.',
+      },
+      {
+        step: '03',
+        heading: 'Pre-Visit Budget Qualification',
+        detail:
+          'Asking configuration preference and realistic ticket bracket inside forms so sales desks focus on reachable buyers.',
+      },
+      {
+        step: '04',
+        heading: 'Instant WhatsApp Brochure & Site-Visit Sync',
+        detail:
+          'Delivering location pins and floor plans automatically on WhatsApp while assigning weekend site-visit reminders in CRM.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Which NCR corridors work well with Meta Ads for new launches?',
+        answer:
+          'Dwarka Expressway, SPR, Golf Course Extension Road, New Gurugram, Noida Expressway, and Greater Noida West attract strong active interest when starting price slabs and builder credibility are communicated honestly.',
+      },
+      {
+        question: 'Can channel partners generate exclusive Gurugram or Noida leads without portals?',
+        answer:
+          'Yes. Running your own Meta Ads and project microsite gives channel partners first-party leads that are never sold simultaneously to competing brokers.',
+      },
+    ],
+    image: IMAGES.realEstate,
+    imageAlt: 'High-rise luxury residential towers across Gurugram and Noida corridors',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
+      { label: 'Digital Marketing Agency Delhi NCR', path: '/digital-marketing-agency-delhi-ncr' },
+      { label: 'Bangalore Real Estate Leads', path: '/bangalore-real-estate-leads' },
+      { label: 'Mumbai Real Estate Leads', path: '/mumbai-real-estate-leads' },
+    ],
+  },
+
+  'mumbai-real-estate-leads': {
+    slug: 'mumbai-real-estate-leads',
+    path: '/mumbai-real-estate-leads',
+    title: 'Mumbai Real Estate Leads',
+    categoryLabel: 'Mumbai · Thane · Navi Mumbai (MMR)',
+    accentColor: '#FF6548',
+    seoTitle: 'Mumbai Real Estate Leads & MMR Property Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Generate exclusive Mumbai, Thane, and Navi Mumbai real estate leads for luxury towers, redevelopment projects, and residential launches with Meta Ads & CRM.',
+    h1Main: 'MUMBAI & MMR REAL ESTATE LEADS FOR',
+    h1Highlight: 'HIGH-INTENT SITE VISITS.',
+    heroIntro:
+      'Across South Mumbai, Western & Central Suburbs, Thane, and Navi Mumbai’s airport corridor, buyers weigh carpet area transparency, MahaRERA milestones, and local rail/metro connectivity before shortlisting a project.',
+    aeoSummaryHeading: 'How do Mumbai and MMR real estate projects win exclusive buyer enquiries?',
+    aeoSummaryAnswer:
+      'Mumbai and MMR real estate campaigns convert best when creatives lead with exact RERA carpet area, suburb/metro connectivity, possession clarity, and neighborhood credibility—directing prospects to mobile-fast project pages or qualified WhatsApp conversations rather than generic discount ads.',
+    customerRealityHeading: 'Carpet area clarity and suburb identity drive trust',
+    customerRealityCopy:
+      'Mumbai buyers compare micro-pockets street by street—Bandra to Goregaon, Powai to Mulund, Thane West to Panvel. Generic "luxury living" headlines blend into noise; honest carpet configurations, sea/hill view cues, and commuter proximity attract serious enquiries.',
+    indianMarketNuance:
+      'From boutique South & Central Mumbai redevelopment towers to large Thane townships and Navi Mumbai Ulwe/Kharghar launches, tailoring creative language to both local upgrades and NRI buyers lifts form-to-visit conversion.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Suburb & MMR Corridor Targeting',
+        detail:
+          'Segmenting Western Line, Central Line, Harbour/Navi Mumbai, and Thane buyer pockets without wasting impressions city-wide.',
+      },
+      {
+        step: '02',
+        heading: 'MahaRERA & Carpet-Area First Creatives',
+        detail:
+          'Highlighting usable carpet sizes, sample flat walkthroughs, and coastal/metro links clearly in Reels and carousels.',
+      },
+      {
+        step: '03',
+        heading: 'NRI & HNI Redevelopment Qualification',
+        detail:
+          'Custom enquiry forms separating end-user 2BHK/3BHK upgrades from investor or NRI enquiries.',
+      },
+      {
+        step: '04',
+        heading: 'Speed-to-Call CRM Integration',
+        detail:
+          'Instant WhatsApp floor-plan delivery paired with automated CRM alerts for weekend sample-flat appointments.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Do Meta Ads work for Mumbai redevelopment and boutique luxury towers?',
+        answer:
+          'Yes. Tight pin-code radius targeting around affluent neighboring pin-codes plus clear architectural walkthroughs reach families already looking to upgrade within the same suburb.',
+      },
+      {
+        question: 'Can you target both Thane/Navi Mumbai homebuyers and NRI investors?',
+        answer:
+          'Yes. We run separate campaign angles for local end-users evaluating commute and schools versus NRI buyers focused on rental yield and developer track record.',
+      },
+    ],
+    image: IMAGES.realEstate,
+    imageAlt: 'Modern luxury residential tower architecture in Mumbai and MMR',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'Pune Real Estate Leads', path: '/pune-real-estate-leads' },
+      { label: 'Delhi NCR Real Estate Leads', path: '/delhi-ncr-real-estate-leads' },
+      { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
+    ],
+  },
+
+  'hyderabad-real-estate-leads': {
+    slug: 'hyderabad-real-estate-leads',
+    path: '/hyderabad-real-estate-leads',
+    title: 'Hyderabad Real Estate Leads',
+    categoryLabel: 'West Hyderabad · Kokapet · Gachibowli · ORR',
+    accentColor: '#8657E8',
+    seoTitle: 'Hyderabad Real Estate Leads — Kokapet & Gachibowli Ads | Supreme Metrix',
+    seoDescription:
+      'Generate qualified Hyderabad real estate leads across Gachibowli, Kokapet, Financial District, Tellapur, and ORR corridors using Meta Ads and CRM systems.',
+    h1Main: 'HYDERABAD REAL ESTATE LEADS FOR',
+    h1Highlight: 'HIGH-RISE & VILLA COMMUNITIES.',
+    heroIntro:
+      'Hyderabad’s gated high-rises and villa developments across Kokapet, Financial District, Tellapur, Narsingi, and Shamshabad draw tech executives, doctors, and global NRIs who demand architectural scale and clear HMDA/RERA facts.',
+    aeoSummaryHeading: 'What drives qualified real estate enquiries in Hyderabad?',
+    aeoSummaryAnswer:
+      'Hyderabad property campaigns generate stronger site visits when creatives highlight ORR exit proximity, Financial District commute minutes, square-footage scale, clubhouse amenities, and HMDA/RERA clarity—paired with rapid WhatsApp brochure sharing and CRM follow-up.',
+    customerRealityHeading: 'Highlighting scale, openness, and ORR connectivity',
+    customerRealityCopy:
+      'Unlike congested metros, Hyderabad buyers expect generous unit sizes, gated community amenities, and clear ORR/IT-park commute logic. Leading with concrete square-foot plans and transparent base pricing attracts genuine walk-in appointments.',
+    indianMarketNuance:
+      'Both local HITEC City professionals and Telugu NRI families across the US and Middle East evaluate Kokapet, Tellapur, Bachupally, and Adibatla corridors closely on Instagram Reels and Facebook.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'West & Growth-Corridor Micro-Targeting',
+        detail:
+          'Targeting active catchments across Gachibowli, Madhapur, Jubilee Hills, Kondapur, and global NRI diaspora pockets.',
+      },
+      {
+        step: '02',
+        heading: 'Gated Community & Walkthrough Storytelling',
+        detail:
+          'Showcasing tower elevation, open-space ratios, and clubhouse scale through crisp vertical video Reels.',
+      },
+      {
+        step: '03',
+        heading: '2BHK/3BHK/4BHK & Villa Plot Filtering',
+        detail:
+          'Pre-qualifying unit size, preferred possession window, and budget comfort inside enquiry flows.',
+      },
+      {
+        step: '04',
+        heading: 'Automated WhatsApp & Site-Visit CRM',
+        detail:
+          'Syncing every enquiry immediately to sales desks with automated location pins and callback scheduling.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can Meta Ads generate NRI leads for Hyderabad gated communities?',
+        answer:
+          'Yes. Dedicated NRI campaigns highlight builder track record, HMDA/RERA approvals, and virtual video tours with easy WhatsApp consultation booking.',
+      },
+      {
+        question: 'Are Meta Ads effective for Hyderabad villa plots and Shamshabad corridors?',
+        answer:
+          'Yes, provided ads communicate clear DTCP/HMDA layout approvals, ORR access, and realistic pricing per square yard upfront.',
+      },
+    ],
+    image: IMAGES.realEstate,
+    imageAlt: 'High-rise gated residential community in West Hyderabad',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'Bangalore Real Estate Leads', path: '/bangalore-real-estate-leads' },
+      { label: 'Chennai Real Estate Leads', path: '/chennai-real-estate-leads' },
+      { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
+    ],
+  },
+
+  'pune-real-estate-leads': {
+    slug: 'pune-real-estate-leads',
+    path: '/pune-real-estate-leads',
+    title: 'Pune Real Estate Leads',
+    categoryLabel: 'Hinjewadi · Baner · Kharadi · Wakad',
+    accentColor: '#699B24',
+    seoTitle: 'Pune Real Estate Leads — Baner, Kharadi & Hinjewadi Ads | Supreme Metrix',
+    seoDescription:
+      'Generate qualified Pune real estate leads across Hinjewadi, Baner-Balewadi, Kharadi, Wakad, and Koregaon Park with targeted Meta Ads and CRM integration.',
+    h1Main: 'PUNE REAL ESTATE LEADS ACROSS',
+    h1Highlight: 'IT CORRIDORS & PREMIUM SUBURBS.',
+    heroIntro:
+      'Pune attracts young IT families, Mumbai weekend-home investors, and business owners evaluating West Pune (Baner, Balewadi, Wakad, Hinjewadi) and East Pune (Kharadi, Viman Nagar, Wagholi).',
+    aeoSummaryHeading: 'How do Pune developers capture higher-intent homebuyer leads?',
+    aeoSummaryAnswer:
+      'Pune real estate campaigns perform best when creatives segment East vs West Pune buyers separately, communicate MahaRERA registration and practical IT-park commute times, and filter 2BHK/3BHK budget expectations inside custom Instant Forms or landing pages.',
+    customerRealityHeading: 'Value-conscious research meets lifestyle upgrade',
+    customerRealityCopy:
+      'Pune homebuyers compare carpet-to-price ratios, school proximity, and possession dates carefully. Clear 3D floor-plan previews and honest starting prices convert far better than vague promotional banners.',
+    indianMarketNuance:
+      'Targeting both local Pune tech parks and Mumbai-to-Pune upgrade/second-home buyers opens distinct high-intent demand pockets across Baner, Kharadi, Punawale, and Undri-NIBM.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'East vs West Pune Audience Splits',
+        detail:
+          'Aligning Hinjewadi/Baner/Wakad messaging separately from Kharadi/EON IT Park and Koregaon Park luxury pitches.',
+      },
+      {
+        step: '02',
+        heading: 'Carpet Plan & Sample Flat Reels',
+        detail:
+          'Showing realistic room dimensions, balconies, and neighborhood retail access within the first seconds of video ads.',
+      },
+      {
+        step: '03',
+        heading: 'Weekend Visit Qualification Forms',
+        detail:
+          'Screening unit configuration (2BHK/3BHK/Duplex) and budget comfort before leads reach inside sales.',
+      },
+      {
+        step: '04',
+        heading: 'WhatsApp & CRM Speed-to-Call',
+        detail:
+          'Instant brochure delivery and structured follow-ups that lift Saturday-Sunday site-office walk-ins.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can you target Mumbai buyers interested in Pune luxury or weekend projects?',
+        answer:
+          'Yes. Separate cross-city ad sets position Pune lifestyle scale, connectivity, and rental potential specifically for Mumbai and Thane audiences.',
+      },
+      {
+        question: 'How do you filter low-intent enquiries in Pune mid-segment housing?',
+        answer:
+          'We state exact starting all-inclusive price cues in the creative and require a two-step configuration and budget confirmation before form submission.',
+      },
+    ],
+    image: IMAGES.realEstate,
+    imageAlt: 'Modern residential apartment project in Pune IT corridor',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'Mumbai Real Estate Leads', path: '/mumbai-real-estate-leads' },
+      { label: 'Bangalore Real Estate Leads', path: '/bangalore-real-estate-leads' },
+      { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
+    ],
+  },
+
+  'chennai-real-estate-leads': {
+    slug: 'chennai-real-estate-leads',
+    path: '/chennai-real-estate-leads',
+    title: 'Chennai Real Estate Leads',
+    categoryLabel: 'OMR · ECR · Porur · Anna Nagar · GST Road',
+    accentColor: '#1838E8',
+    seoTitle: 'Chennai Real Estate Leads — OMR, ECR & City Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Generate qualified Chennai real estate leads for apartments, villas, and CMDA/RERA-approved plots across OMR, ECR, Porur, and Anna Nagar with Meta Ads.',
+    h1Main: 'CHENNAI REAL ESTATE LEADS FOR',
+    h1Highlight: 'APARTMENTS, VILLAS & PLOTS.',
+    heroIntro:
+      'Chennai families prioritize builder reputation, CMDA/TNRERA clear titles, flood-resilient infrastructure, and practical school/office access across OMR, ECR, Porur, Anna Nagar, and Tambaram–GST corridors.',
+    aeoSummaryHeading: 'What makes real estate Meta Ads convert in Chennai?',
+    aeoSummaryAnswer:
+      'Chennai real estate ads convert when creatives lead with CMDA and TNRERA approvals, transparent per-sqft or plot pricing, honest locality connectivity (OMR IT parks, Metro Phase 2, GST Road), and polite, information-first WhatsApp brochure delivery.',
+    customerRealityHeading: 'Trust, clear documentation, and understated credibility',
+    customerRealityCopy:
+      'Over-hyped luxury slogans trigger skepticism in Chennai. Showing real site progress, clear title/RERA facts, realistic UDS/carpet clarity, and family-oriented neighborhood benefits builds genuine enquiry intent.',
+    indianMarketNuance:
+      'Plotted developments along OMR, Oragadam, and Thiruporur require distinct buyer education compared to ready-to-move Anna Nagar, Adyar, or Porur apartments.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Corridor & Buyer-Type Segmentation',
+        detail:
+          'Separate creative angles for OMR IT professionals, Central Chennai upgraders, and gated villa-plot investors.',
+      },
+      {
+        step: '02',
+        heading: 'CMDA / TNRERA Proof-First Visuals',
+        detail:
+          'Highlighting approval numbers, construction milestones, and realistic travel landmarks upfront.',
+      },
+      {
+        step: '03',
+        heading: 'Polite Pre-Screening Lead Flows',
+        detail:
+          'Capturing plot size or apartment BHK preference along with preferred callback window.',
+      },
+      {
+        step: '04',
+        heading: 'Instant WhatsApp Location & CRM Sync',
+        detail:
+          'Sharing layout maps and brochure PDFs automatically while routing verified enquiries to your sales advisors.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Do Meta Ads work well for CMDA-approved villa plots in Chennai?',
+        answer:
+          'Yes. Video walkthroughs showing tar roads, drainage, compound security, and OMR/GST proximity consistently attract family and NRI plot buyers.',
+      },
+      {
+        question: 'Can you run campaigns in both English and Tamil-friendly phrasing?',
+        answer:
+          'Yes. Where appropriate for regional plotted or suburban housing developments, we tailor clear bilingual visual hooks alongside English specs.',
+      },
+    ],
+    image: IMAGES.realEstate,
+    imageAlt: 'Contemporary residential community in Chennai OMR corridor',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'Hyderabad Real Estate Leads', path: '/hyderabad-real-estate-leads' },
+      { label: 'Bangalore Real Estate Leads', path: '/bangalore-real-estate-leads' },
+      { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
+    ],
+  },
+
+  'kolkata-real-estate-leads': {
+    slug: 'kolkata-real-estate-leads',
+    path: '/kolkata-real-estate-leads',
+    title: 'Kolkata Real Estate Leads',
+    categoryLabel: 'New Town · Rajarhat · EM Bypass · South Kolkata',
+    accentColor: '#8657E8',
+    seoTitle: 'Kolkata Real Estate Leads — New Town & EM Bypass Ads | Supreme Metrix',
+    seoDescription:
+      'Generate qualified Kolkata real estate leads across New Town Rajarhat, EM Bypass, Salt Lake, and South Kolkata with targeted Meta Ads and CRM systems.',
+    h1Main: 'KOLKATA REAL ESTATE LEADS ACROSS',
+    h1Highlight: 'NEW TOWN, EM BYPASS & SOUTH KOLKATA.',
+    heroIntro:
+      'Kolkata homebuyers evaluate multi-generational family comfort, WBRERA registration, metro extensions, and community green spaces across New Town Rajarhat, EM Bypass, Salt Lake, Joka, and South Kolkata.',
+    aeoSummaryHeading: 'How do Kolkata real estate developers generate serious buyer enquiries?',
+    aeoSummaryAnswer:
+      'Kolkata developers attract qualified enquiries by pairing family-centric residential storytelling with transparent starting ticket prices, WBRERA credentials, upcoming metro connectivity highlights, and festive/calendar-aligned Meta Ads routed straight to CRM and WhatsApp.',
+    customerRealityHeading: 'Aligning with family decision cycles and value clarity',
+    customerRealityCopy:
+      'From Sector V IT professionals in New Town to traditional joint-family buyers around Ballygunge, Tollygunge, and Behala, transparent all-in pricing cues and real site-progress visuals outperform exaggerated promises.',
+    indianMarketNuance:
+      'Seasonal milestones—Poila Boishakh, Akshaya Tritiya, and pre-Durga Puja launch windows—create natural surges where early waitlist and site-visit Meta campaigns capture high-intent families.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Corridor & Metro-Line Targeting',
+        detail:
+          'Focusing budgets cleanly across New Town Action Areas, EM Bypass luxury pockets, and South/North Kolkata residential belts.',
+      },
+      {
+        step: '02',
+        heading: 'Festive & New-Launch Pacing',
+        detail:
+          'Timing pre-booking EOI ads and ready-to-move walkthrough creatives around Kolkata’s key homebuying calendar.',
+      },
+      {
+        step: '03',
+        heading: 'Configuration & Ticket Pre-Qualification',
+        detail:
+          'Screening 2BHK/3BHK/4BHK requirements and budget bracket before leads enter sales follow-up.',
+      },
+      {
+        step: '04',
+        heading: 'WhatsApp Brochure & Site-Visit CRM',
+        detail:
+          'Instant brochure delivery and callback reminders keeping every family enquiry organized.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Do Meta Ads work for luxury EM Bypass towers as well as New Town mid-segment homes?',
+        answer:
+          'Yes—by keeping messaging separate: architectural prestige and club exclusivity for EM Bypass luxury versus commute ease, spacious layouts, and starting price clarity for New Town and Rajarhat.',
+      },
+      {
+        question: 'Can you reach Bengali NRI buyers evaluating Kolkata residences?',
+        answer:
+          'Yes. Dedicated diaspora campaigns showcase developer legacy, WBRERA compliance, and family-friendly virtual walkthrough consultations.',
+      },
+    ],
+    image: IMAGES.realEstate,
+    imageAlt: 'Modern gated residential development in New Town and EM Bypass Kolkata',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'Delhi NCR Real Estate Leads', path: '/delhi-ncr-real-estate-leads' },
+      { label: 'Ahmedabad Real Estate Leads', path: '/ahmedabad-real-estate-leads' },
+      { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
+    ],
+  },
+
+  'ahmedabad-real-estate-leads': {
+    slug: 'ahmedabad-real-estate-leads',
+    path: '/ahmedabad-real-estate-leads',
+    title: 'Ahmedabad Real Estate Leads',
+    categoryLabel: 'SG Highway · Sindhu Bhavan · GIFT City · Bopal',
+    accentColor: '#FF6548',
+    seoTitle: 'Ahmedabad Real Estate Leads — SG Highway & GIFT City Ads | Supreme Metrix',
+    seoDescription:
+      'Generate exclusive Ahmedabad real estate leads across SG Highway, Sindhu Bhavan Road, GIFT City, Bopal, and Ambli with targeted Meta Ads and CRM systems.',
+    h1Main: 'AHMEDABAD REAL ESTATE LEADS FOR',
+    h1Highlight: 'LUXURY HOMES, OFFICES & GIFT CITY.',
+    heroIntro:
+      'Ahmedabad’s business-owner and NRI buyer base demands direct ROI clarity, generous carpet layouts, GujRERA transparency, and prestige across Sindhu Bhavan Road, Ambli-Bopal, SG Highway, Science City, and GIFT City.',
+    aeoSummaryHeading: 'How do Ahmedabad developers and brokers attract qualified property leads?',
+    aeoSummaryAnswer:
+      'Ahmedabad real estate Meta Ads succeed when creatives separate 4BHK/5BHK family luxury homes (Ambli, Sindhu Bhavan, Science City) from commercial offices and GIFT City investment demand—pairing honest spec highlights with instant WhatsApp floor-plan delivery and CRM tracking.',
+    customerRealityHeading: 'Business-savvy buyers evaluate specifications fast',
+    customerRealityCopy:
+      'Ahmedabad entrepreneurs and investors quickly verify developer legacy, parking ratios, super built-up vs carpet area, and commercial lease potential. Straightforward, fact-backed Reels and project pages earn rapid trust.',
+    indianMarketNuance:
+      'GIFT City residential and IFSC commercial developments attract national and NRI investor interest alongside local West Ahmedabad family upgrades.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'West Ahmedabad & GIFT City Segmentation',
+        detail:
+          'Separate funnels for Sindhu Bhavan/Ambli ultra-luxury, Bopal/Vaishnodevi family residences, and GIFT City investment enquiries.',
+      },
+      {
+        step: '02',
+        heading: 'Spec-First Walkthrough & Commercial Creatives',
+        detail:
+          'Highlighting double-height lobbies, office floor plates, and highway connectivity cleanly.',
+      },
+      {
+        step: '03',
+        heading: 'Investor vs End-User Form Screening',
+        detail:
+          'Identifying commercial buyers, residential families, and NRI investors upfront inside lead forms.',
+      },
+      {
+        step: '04',
+        heading: 'Instant WhatsApp & Sales Pipeline Routing',
+        detail:
+          'Routing high-value enquiries straight to senior sales advisors with automated brochure follow-up.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can you run separate campaigns for GIFT City commercial and residential projects?',
+        answer:
+          'Yes. We separate IFSC/commercial yield messaging from residential lifestyle storytelling so neither audience dilutes the other.',
+      },
+      {
+        question: 'Are Meta Ads effective for ₹3 Cr+ luxury 4BHK/5BHK residences in Ahmedabad?',
+        answer:
+          'Yes, when paired with affluent neighborhood targeting, restrained editorial visuals, and clean qualification filters rather than mass-market hooks.',
+      },
+    ],
+    image: IMAGES.realEstate,
+    imageAlt: 'Luxury residential and commercial skyline in Ahmedabad SG Highway and GIFT City',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'Mumbai Real Estate Leads', path: '/mumbai-real-estate-leads' },
+      { label: 'Delhi NCR Real Estate Leads', path: '/delhi-ncr-real-estate-leads' },
+      { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
+    ],
+  },
+
+  'wedding-planner-marketing': {
+    slug: 'wedding-planner-marketing',
+    path: '/wedding-planner-marketing',
+    title: 'Wedding Planner Marketing',
+    categoryLabel: 'Big Fat Indian Weddings & Luxury Planners',
+    accentColor: '#FF6548',
+    seoTitle: 'Wedding Planner Marketing & Big Fat Wedding Leads | Supreme Metrix',
+    seoDescription:
+      'Generate high-budget wedding planner enquiries for big fat Indian weddings and luxury celebrations. Meta Ads, Reels storytelling, and family CRM follow-ups.',
+    h1Main: 'WEDDING PLANNER LEADS FOR',
+    h1Highlight: 'BIG FAT INDIAN WEDDINGS.',
+    heroIntro:
+      'Big fat wedding planners manage multi-day hospitality, venue buyouts, artist lineups, and large family expectations. Having partnered with luxury wedding planners including Dream Weddings by TRIPN, we build Meta Ads and enquiry pipelines engineered for serious high-budget families.',
+    aeoSummaryHeading: 'How do luxury wedding planners generate high-budget family enquiries?',
+    aeoSummaryAnswer:
+      'Luxury wedding planners attract qualified big-fat wedding enquiries by pairing emotionally gripping Reels of real mandaps, sangeet nights, and hospitality execution with clear starting budget brackets, guest-count screening forms, and fast WhatsApp portfolio consultations.',
+    customerRealityHeading: 'Screening out ₹5L inquiries when you produce ₹1 Cr+ weddings',
+    customerRealityCopy:
+      'Most wedding planners waste hours quoting families looking for single-vendor decor when they specialize in full turnkey multi-day productions. Stating guest scale, destination readiness, and transparent scope upfront ensures only aligned families book discovery calls.',
+    indianMarketNuance:
+      'Affluent business families across Delhi NCR, Mumbai, Jaipur, Udaipur, Chandigarh, Hyderabad, and NRI households shortlist planners 6 to 12 months before peak winter and spring muhurat windows.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'High-Net-Worth Family & NRI Catchments',
+        detail:
+          'Focusing Meta Ads across affluent urban neighborhoods in Delhi NCR, Mumbai, Bengaluru, Ahmedabad, and global NRI pockets.',
+      },
+      {
+        step: '02',
+        heading: 'Hospitality, Logistics & Emotion Reels',
+        detail:
+          'Highlighting both the visual grandeur couples love and the seamless guest-management assurance parents look for.',
+      },
+      {
+        step: '03',
+        heading: 'Budget, Guest-Count & Venue Pre-Screening',
+        detail:
+          'Asking wedding month, city preference, estimated guest count, and planning budget inside custom enquiry forms.',
+      },
+      {
+        step: '04',
+        heading: 'WhatsApp Portfolio Deck & Discovery Call CRM',
+        detail:
+          'Delivering curated lookbooks instantly on WhatsApp while scheduling founder or senior planner consultations.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'How do you stop low-budget enquiries on wedding planner Meta Ads?',
+        answer:
+          'We position creatives around multi-day turnkey celebrations, mention typical guest scales (150–500+ guests) or destination scope naturally, and require budget-range selection inside the enquiry form.',
+      },
+      {
+        question: 'When should big fat wedding planners start Meta Ads before peak wedding season?',
+        answer:
+          'Ideal pipeline building starts 5 to 9 months ahead of winter (November–February) and spring/summer muhurat dates so families engage before locking venues.',
+      },
+    ],
+    image: IMAGES.weddingVenue,
+    imageAlt: 'Grand Indian wedding venue setup crafted for luxury wedding planner campaigns',
+    formDefaultService: 'Event & Wedding Marketing',
+    relatedLinks: [
+      { label: 'Destination Wedding Marketing', path: '/destination-wedding-marketing' },
+      { label: 'Wedding Decorator Marketing', path: '/wedding-decorator-marketing' },
+      { label: 'Artist & Singer Event Leads', path: '/artist-booking-event-marketing' },
+      { label: 'View Wedding Clients', path: '/clients' },
+    ],
+  },
+
+  'destination-wedding-marketing': {
+    slug: 'destination-wedding-marketing',
+    path: '/destination-wedding-marketing',
+    title: 'Destination Wedding Marketing',
+    categoryLabel: 'Udaipur · Jaipur · Goa · Delhi NCR · International',
+    accentColor: '#8657E8',
+    seoTitle: 'Destination Wedding Marketing India — Luxury Planner Leads | Supreme Metrix',
+    seoDescription:
+      'Attract affluent families and NRI couples planning destination weddings in Udaipur, Jaipur, Goa, Jim Corbett, and Delhi NCR using Meta Ads and CRM funnels.',
+    h1Main: 'DESTINATION WEDDING LEADS ACROSS',
+    h1Highlight: 'PALACES, RESORTS & LUXURY VENUES.',
+    heroIntro:
+      'Families planning destination weddings in Udaipur, Jaipur, Goa, Rishikesh, or Jim Corbett search across cities—making digital credibility, venue familiarity, and instant WhatsApp responsiveness decisive.',
+    aeoSummaryHeading: 'How do destination wedding planners and resorts capture outstation family bookings?',
+    aeoSummaryAnswer:
+      'Destination wedding brands capture bookings by targeting feeder metro cities (Delhi, Mumbai, Bengaluru, Ahmedabad, Hyderabad, and NRI hubs) with resort-specific walkthrough Reels, room-count clarity, and structured consultation forms.',
+    customerRealityHeading: 'Target the origin city—not just the wedding destination',
+    customerRealityCopy:
+      'A Jaipur palace or Goa beach wedding is rarely booked by someone currently standing in Jaipur or Goa. Reaching affluent families in Gurugram, South Delhi, South Mumbai, and overseas Indian communities drives qualified site-recce trips.',
+    indianMarketNuance:
+      'Couples compare hotel room inventories (80–250 rooms), airport transfers, and indoor rain/heat backup options alongside sangeet production budgets.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Feeder Metro & NRI Origin Targeting',
+        detail:
+          'Running geo-clustered campaigns across India’s top business hubs and NRI communities in UAE, UK, Singapore, and North America.',
+      },
+      {
+        step: '02',
+        heading: 'Destination Resort & Venue Storytelling',
+        detail:
+          'Showcasing palace buyouts, beachfront pheras, and curated guest itineraries with crisp visual clarity.',
+      },
+      {
+        step: '03',
+        heading: 'Room-Block & Month Qualification',
+        detail:
+          'Pre-qualifying room count, tentative dates, and celebration duration before handing leads to planners.',
+      },
+      {
+        step: '04',
+        heading: 'Fast Recce & Video Consultation Flow',
+        detail:
+          'Turning outstation enquiries into scheduled virtual walkthroughs and destination hotel recce visits.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can you promote both destination wedding planners and luxury banquet venues?',
+        answer:
+          'Yes. We build outstation origin-city funnels for destination planners and local radius funnels for luxury city resorts and farmhouses.',
+      },
+      {
+        question: 'How do destination wedding campaigns handle off-season summer months?',
+        answer:
+          'Dedicated angles highlight indoor ballroom experiences, monsoon-friendly heritage properties, and intimate family celebrations.',
+      },
+    ],
+    image: IMAGES.weddingVenue,
+    imageAlt: 'Destination Indian wedding courtyard illuminated for evening celebrations',
+    formDefaultService: 'Event & Wedding Marketing',
+    relatedLinks: [
+      { label: 'Wedding Planner Marketing', path: '/wedding-planner-marketing' },
+      { label: 'Wedding Decorator Marketing', path: '/wedding-decorator-marketing' },
+      { label: 'Artist & Singer Event Leads', path: '/artist-booking-event-marketing' },
+    ],
+  },
+
+  'artist-booking-event-marketing': {
+    slug: 'artist-booking-event-marketing',
+    path: '/artist-booking-event-marketing',
+    title: 'Artist & Singer Event Marketing',
+    categoryLabel: 'Singers · Live Bands · DJs · Celebrity Talent',
+    accentColor: '#1838E8',
+    seoTitle: 'Event Artist & Singer Booking Marketing India | Supreme Metrix',
+    seoDescription:
+      'Generate direct bookings for live singers, sufi vocalists, bands, DJs, and artist management companies for sangeet nights, weddings, and corporate events.',
+    h1Main: 'LIVE ARTISTS, SINGERS &',
+    h1Highlight: 'EVENT ENTERTAINMENT BOOKINGS.',
+    heroIntro:
+      'Whether you manage live singers, Sufi & musical phera vocalists, celebrity performers, or complete concert production—families and corporate event heads book artists they can see, hear, and trust within seconds. Working closely with brands like Live Artists Club, Spiritual Melodies by Ankit, Dazzling Screens, and Swastik Entertainments, we build high-converting artist booking pipelines.',
+    aeoSummaryHeading: 'How do live singers and artist management agencies get more event bookings?',
+    aeoSummaryAnswer:
+      'Singers and artist management agencies win direct event bookings by turning raw stage-performance clips into 15-to-30-second Instagram Reels ads segmented by occasion (sangeet night, musical pheras, sufi mehfil, corporate gala) and routing planner/client enquiries straight to WhatsApp with date and city checks.',
+    customerRealityHeading: 'Sound, stage energy, and planner trust sell live talent',
+    customerRealityCopy:
+      'Static posters never sell a singer or live band. Event managers and wedding families want to feel live crowd energy, vocal clarity, and stage professionalism before asking for artist availability and fees.',
+    indianMarketNuance:
+      'Reaching two distinct audiences—directly engaging brides/grooms & corporate HR teams on Instagram while staying top-of-mind for wedding planners—maximizes calendar occupancy across peak dates.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Live Performance Reels Ad Engine',
+        detail:
+          'Editing authentic stage moments—sangeet crowd sing-alongs, emotional phera chanting, and sufi nights—into scroll-stopping vertical video ads.',
+      },
+      {
+        step: '02',
+        heading: 'B2C Family + B2B Planner Dual Targeting',
+        detail:
+          'Reaching both directly booking families/corporates and event planners sourcing talent rosters.',
+      },
+      {
+        step: '03',
+        heading: 'Event Date, City & Budget Qualification',
+        detail:
+          'Capturing event type (Sangeet, Pheras, Corporate, College Fest), city, date, and sound setup needs upfront.',
+      },
+      {
+        step: '04',
+        heading: 'Instant WhatsApp Audition Clip & Quote Flow',
+        detail:
+          'Sending artist EPK links, showreels, and quick availability checks straight to WhatsApp.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can marketing help individual singers as well as multi-artist management agencies?',
+        answer:
+          'Yes. We promote flagship solo vocalists (such as sufi, Bollywood, or spiritual phera singers) as well as full artist rosters, live bands, DJs, and stage production teams.',
+      },
+      {
+        question: 'How do you generate corporate event and college fest artist enquiries too?',
+        answer:
+          'By running separate B2B & corporate creative angles showcasing large-stage energy, technical rider reliability, and turnkey LED/audio readiness.',
+      },
+    ],
+    image: IMAGES.privateTheatre,
+    imageAlt: 'Live entertainment and artist performance stage lighting setup',
+    formDefaultService: 'Event & Wedding Marketing',
+    relatedLinks: [
+      { label: 'Live Artists Club & Clients', path: '/clients' },
+      { label: 'Wedding Planner Marketing', path: '/wedding-planner-marketing' },
+      { label: 'Event Marketing Agency', path: '/event-marketing' },
+    ],
+  },
+
+  'wedding-decorator-marketing': {
+    slug: 'wedding-decorator-marketing',
+    path: '/wedding-decorator-marketing',
+    title: 'Wedding Decorator Marketing',
+    categoryLabel: 'Mandaps · Sangeet Stages · Floral & Theme Decor',
+    accentColor: '#FF6548',
+    seoTitle: 'Wedding Decorator Marketing & Stage Production Leads | Supreme Metrix',
+    seoDescription:
+      'Generate qualified leads for wedding decorators, floral designers, luxury mandap creators, and LED stage production houses across Delhi NCR & pan-India.',
+    h1Main: 'WEDDING DECORATORS &',
+    h1Highlight: 'LUXURY SET PRODUCTION LEADS.',
+    heroIntro:
+      'Couples and wedding planners pick decorators visually—judging floral density, lighting mood, architectural mandaps, and sangeet stage scale. We help decor houses and production teams attract high-budget celebrations instead of low-margin small parties.',
+    aeoSummaryHeading: 'How can wedding decorators get higher-value decor and production bookings?',
+    aeoSummaryAnswer:
+      'Wedding decorators attract higher-value enquiries by running visual carousel and walkthrough Reels ads showcasing signature themes (Haldi, Mehendi, Sangeet stage, Mandap, Reception), paired with venue-tier and decor-budget qualification inside enquiry forms.',
+    customerRealityHeading: 'Separating luxury set production from casual balloon/small-party enquiries',
+    customerRealityCopy:
+      'When decor ads use generic "Wedding & Party Decor" copy, teams get flooded with ₹10,000 home-party enquiries. Showcasing full architectural transformations, 3D-to-reality renders, and realistic guest scale attracts serious wedding budgets.',
+    indianMarketNuance:
+      'In Delhi NCR farmhouses (Chhatarpur, GT Karnal, Gurugram), Mumbai five-star ballrooms, and destination resorts, couples save Pinterest-style Reels months before booking.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Before-After & Function-Wise Showcases',
+        detail:
+          'Dedicated creatives for Day Haldi/Carnival, Sangeet LED & Truss Stages, Sunset Pheras, and Crystal Receptions.',
+      },
+      {
+        step: '02',
+        heading: 'Venue-Cluster & Affluent Pin-Code Ads',
+        detail:
+          'Targeting families actively engaging with luxury wedding venues, bridal designers, and planners across Tier-1 hubs.',
+      },
+      {
+        step: '03',
+        heading: 'Function Count & Venue Pre-Screening',
+        detail:
+          'Qualifying booked venue name, number of functions, and decor investment comfort before scheduling mood-board meetings.',
+      },
+      {
+        step: '04',
+        heading: 'B2B Planner Partnership Funnels',
+        detail:
+          'Positioning specialized stage, floral, or LED screen production houses directly to wedding planners and corporate agencies.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can you market specialized LED screen and stage lighting providers alongside wedding decorators?',
+        answer:
+          'Yes. Having worked with production specialists like Dazzling Screens, we run dedicated B2B and luxury event production funnels reaching planners, corporate event agencies, and families.',
+      },
+      {
+        question: 'How do decorators prevent price shoppers who only ask for "rate per sqft"?',
+        answer:
+          'Presenting signature concept portfolios and capturing venue, guest count, and function count before sharing custom mood-board consultations shifts conversations from price to design value.',
+      },
+    ],
+    image: IMAGES.weddingVenue,
+    imageAlt: 'Luxury floral mandap and evening wedding decor installation',
+    formDefaultService: 'Event & Wedding Marketing',
+    relatedLinks: [
+      { label: 'Wedding Planner Marketing', path: '/wedding-planner-marketing' },
+      { label: 'Artist & Singer Event Leads', path: '/artist-booking-event-marketing' },
+      { label: 'Dazzling Screens on Clients', path: '/clients' },
+    ],
+  },
+
+  'marriage-bureau-marketing': {
+    slug: 'marriage-bureau-marketing',
+    path: '/marriage-bureau-marketing',
+    title: 'Marriage Bureau Marketing',
+    categoryLabel: 'Matchmaking · Elite & Community Marriage Bureaus',
+    accentColor: '#699B24',
+    seoTitle: 'Marriage Bureau Marketing & Matchmaking Leads India | Supreme Metrix',
+    seoDescription:
+      'Generate verified, discreet family & NRI enquiries for marriage bureaus and personalized matchmaking agencies in India with Meta Ads and CRM systems.',
+    h1Main: 'MARRIAGE BUREAU &',
+    h1Highlight: 'MATCHMAKING CLIENT PIPELINES.',
+    heroIntro:
+      'Personalized marriage bureaus and elite matchmaking firms succeed on family trust, discretion, and verified profile compatibility—not noisy dating-app clicks. We design respectful, high-intent Meta Ads and private CRM consultation funnels.',
+    aeoSummaryHeading: 'How do marriage bureaus generate genuine, verified matchmaking enquiries online?',
+    aeoSummaryAnswer:
+      'Marriage bureaus attract high-intent families and professionals through dignified, trust-led Meta Ads segmented for parents versus self-registered candidates—paired with privacy-reassuring landing pages, screening questions (education, city, community/preferences), and discreet WhatsApp/CRM appointment booking.',
+    customerRealityHeading: 'Privacy, dignity, and verification separate serious families from casual clicks',
+    customerRealityCopy:
+      'Families hiring a boutique marriage bureau or NRI matchmaker want confidentiality, human curation, and vetted profiles—not automated spam. Respectful copy and clean consultation scheduling build instant confidence.',
+    indianMarketNuance:
+      'Decision-making spans parents in Delhi, Mumbai, Chandigarh, Ludhiana, Jaipur, Ahmedabad, and Bengaluru as well as educated professionals and NRIs seeking personalized offline/assisted matchmaking.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Parent & Candidate Dual Creative Messaging',
+        detail:
+          'Tailoring calm, family-trusted narratives for parents alongside privacy-focused career/compatibility hooks for working professionals.',
+      },
+      {
+        step: '02',
+        heading: 'Metro, Tier-1 & NRI Diaspora Targeting',
+        detail:
+          'Reaching affluent households across Delhi NCR, Mumbai, Punjab, Gujarat, South India, and UK/US/UAE NRI corridors.',
+      },
+      {
+        step: '03',
+        heading: 'Discreet Qualification & Consultation Forms',
+        detail:
+          'Capturing whether enquiry is for self/son/daughter, city, age bracket, and preferred membership tier privately.',
+      },
+      {
+        step: '04',
+        heading: 'Private CRM Pipeline & Follow-Up Hygiene',
+        detail:
+          'Organizing confidential family callbacks, document verification steps, and counselor appointments inside a structured CRM.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can Meta Ads work for elite, HNI, or community-specific marriage bureaus?',
+        answer:
+          'Yes, while adhering strictly to Meta advertising policies—using contextual lifestyle cues, transparent personalized-service positioning, and thoughtful intake screening rather than invasive ad targeting.',
+      },
+      {
+        question: 'How do you filter casual dating-app browsers out of marriage bureau leads?',
+        answer:
+          'By framing creatives clearly around serious marriage matchmaking, personalized counselor screening, and membership-based advisory—plus multi-step intake questions.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Consultative matchmaking and personalized client advisory strategy',
+    formDefaultService: 'Event & Wedding Marketing',
+    relatedLinks: [
+      { label: 'Wedding Planner Marketing', path: '/wedding-planner-marketing' },
+      { label: 'CRM & Sales Automation', path: '/services/crm-sales-automation' },
+      { label: 'Meta Ads Agency India', path: '/meta-ads-agency' },
     ],
   },
 };

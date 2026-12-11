@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ChevronDown, MessageCircle, Phone, Sparkles } from 'lucide-react';
+import { ArrowRight, ChevronDown, MapPin, MessageCircle, Phone, Sparkles } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
 import MediaFrame from '../components/MediaFrame';
 import RevealSection from '../components/RevealSection';
@@ -56,6 +56,17 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
             '@type': 'Answer',
             text: item.answer,
           },
+        })),
+      },
+      {
+        '@type': 'HowTo',
+        name: `How Supreme Metrix executes ${page.title}`,
+        description: page.aeoSummaryAnswer,
+        step: page.executionPillars.map((pillar, idx) => ({
+          '@type': 'HowToStep',
+          position: idx + 1,
+          name: pillar.heading,
+          text: pillar.detail,
         })),
       },
     ],
@@ -345,6 +356,110 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
           </div>
         </div>
       </RevealSection>
+
+      {page.formDefaultService === 'Real Estate Marketing' && (
+        <section className="border-t border-[#E5EAF2] bg-[#F5F8FC] py-12 sm:py-14">
+          <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8]">
+                  Tier-1 Indian Property Corridors
+                </p>
+                <h2 className="mt-1.5 font-heading text-xl font-extrabold text-[#202431] sm:text-2xl">
+                  Real Estate Lead Generation Across Tier-1 Cities
+                </h2>
+              </div>
+              <Link
+                to="/real-estate-leads"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1838E8] hover:underline"
+              >
+                <span>Pan-India Real Estate Leads</span>
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+
+            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
+              {[
+                { city: 'Delhi NCR', path: '/delhi-ncr-real-estate-leads' },
+                { city: 'Mumbai', path: '/mumbai-real-estate-leads' },
+                { city: 'Bengaluru', path: '/bangalore-real-estate-leads' },
+                { city: 'Hyderabad', path: '/hyderabad-real-estate-leads' },
+                { city: 'Pune', path: '/pune-real-estate-leads' },
+                { city: 'Chennai', path: '/chennai-real-estate-leads' },
+                { city: 'Kolkata', path: '/kolkata-real-estate-leads' },
+                { city: 'Ahmedabad', path: '/ahmedabad-real-estate-leads' },
+              ].map((hub) => {
+                const isCurrent = page.path === hub.path;
+                return (
+                  <Link
+                    key={hub.path}
+                    to={hub.path}
+                    className={`flex min-h-[48px] items-center justify-center gap-1.5 rounded-xl border px-3 py-2.5 text-center text-xs font-bold transition-colors sm:text-sm ${
+                      isCurrent
+                        ? 'border-[#1838E8] bg-[#1838E8] text-white'
+                        : 'border-[#E5EAF2] bg-white text-[#202431] hover:border-[#1838E8] hover:text-[#1838E8]'
+                    }`}
+                  >
+                    <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <span>{hub.city}</span>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {page.formDefaultService === 'Event & Wedding Marketing' && (
+        <section className="border-t border-[#E5EAF2] bg-[#F5F8FC] py-12 sm:py-14">
+          <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#FF6548]">
+                  Weddings, Entertainment &amp; Matchmaking
+                </p>
+                <h2 className="mt-1.5 font-heading text-xl font-extrabold text-[#202431] sm:text-2xl">
+                  Specialized Lead Systems for Wedding &amp; Event Partners
+                </h2>
+              </div>
+              <Link
+                to="/clients"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1838E8] hover:underline"
+              >
+                <span>View Wedding &amp; Event Clients</span>
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+
+            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                { label: 'Wedding Planners (Big Fat Weddings)', path: '/wedding-planner-marketing' },
+                { label: 'Destination Weddings (India & NRI)', path: '/destination-wedding-marketing' },
+                { label: 'Singers, Artists & Event Talent', path: '/artist-booking-event-marketing' },
+                { label: 'Wedding Decorators & Mandap Production', path: '/wedding-decorator-marketing' },
+                { label: 'Marriage Bureaus & Matchmaking', path: '/marriage-bureau-marketing' },
+                { label: 'Event & Entertainment Marketing', path: '/event-marketing' },
+              ].map((hub) => {
+                const isCurrent = page.path === hub.path;
+                return (
+                  <Link
+                    key={hub.path}
+                    to={hub.path}
+                    className={`flex min-h-[50px] items-center justify-between gap-2 rounded-xl border px-4 py-3 text-xs font-bold transition-colors sm:text-sm ${
+                      isCurrent
+                        ? 'border-[#FF6548] bg-[#FF6548] text-white'
+                        : 'border-[#E5EAF2] bg-white text-[#202431] hover:border-[#FF6548] hover:text-[#FF6548]'
+                    }`}
+                  >
+                    <span>{hub.label}</span>
+                    <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
     </>
   );
 }

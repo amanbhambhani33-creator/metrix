@@ -22,14 +22,18 @@ export default function PageSEO({ title, description, path, schema }: PageSEOPro
   useEffect(() => {
     const cleanPath = path === '/' ? '/' : path.replace(/\/+$/, '');
     const canonicalUrl = `${SITE_URL}${cleanPath}`;
+    const defaultOgImage = `${SITE_URL}/assets/aistudio/Supreme_Metrix_Neon_Brand_Identity_734e8ff7.png`;
 
     document.title = title;
     upsertMeta('meta[name="description"]', 'name', 'description', description);
     upsertMeta('meta[property="og:title"]', 'property', 'og:title', title);
     upsertMeta('meta[property="og:description"]', 'property', 'og:description', description);
     upsertMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
+    upsertMeta('meta[property="og:image"]', 'property', 'og:image', defaultOgImage);
+    upsertMeta('meta[property="og:image:alt"]', 'property', 'og:image:alt', title);
     upsertMeta('meta[name="twitter:title"]', 'name', 'twitter:title', title);
     upsertMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description);
+    upsertMeta('meta[name="twitter:image"]', 'name', 'twitter:image', defaultOgImage);
 
     let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonical) {

@@ -112,6 +112,66 @@ async function startServer() {
 
   const distPath = path.resolve(__dirname, 'dist');
   const indexFile = path.join(distPath, 'index.html');
+  const routeMetaFile = path.resolve(__dirname, 'public', 'route-meta.json');
+  const distRouteMetaFile = path.join(distPath, 'route-meta.json');
+  let routeMeta = {};
+  try {
+    const activeMetaFile = fs.existsSync(routeMetaFile) ? routeMetaFile : distRouteMetaFile;
+    if (fs.existsSync(activeMetaFile)) {
+      routeMeta = JSON.parse(fs.readFileSync(activeMetaFile, 'utf8'));
+    }
+  } catch {
+    routeMeta = {};
+  }
+
+  function escapeHtmlAttr(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/"/g, '&quot;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+  }
+
+  function injectRouteSeo(html, reqPath) {
+    const cleanPath = reqPath === '/' ? '/' : reqPath.replace(/\/+$/, '');
+    const meta = routeMeta[cleanPath];
+    if (!meta) return html;
+    const siteBase = (process.env.APP_URL || 'https://supremefinal.vercel.app').replace(/\/+$/, '');
+    const canonicalUrl = `${siteBase}${cleanPath}`;
+    const safeTitle = escapeHtmlAttr(meta.title);
+    const safeDesc = escapeHtmlAttr(meta.description);
+
+    return html
+      .replace(/<title>[\s\S]*?<\/title>/, `<title>${safeTitle}</title>`)
+      .replace(
+        /<meta\s+name="description"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta name="description" content="${safeDesc}" />`
+      )
+      .replace(
+        /<link\s+rel="canonical"\s+href="[\s\S]*?"\s*\/>/,
+        `<link rel="canonical" href="${canonicalUrl}" />`
+      )
+      .replace(
+        /<meta\s+property="og:title"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta property="og:title" content="${safeTitle}" />`
+      )
+      .replace(
+        /<meta\s+property="og:description"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta property="og:description" content="${safeDesc}" />`
+      )
+      .replace(
+        /<meta\s+property="og:url"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta property="og:url" content="${canonicalUrl}" />`
+      )
+      .replace(
+        /<meta\s+name="twitter:title"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta name="twitter:title" content="${safeTitle}" />`
+      )
+      .replace(
+        /<meta\s+name="twitter:description"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta name="twitter:description" content="${safeDesc}" />`
+      );
+  }
 
   if (!fs.existsSync(indexFile)) {
     console.log('Production dist/ build not found; building frontend bundle...');
@@ -140,7 +200,8 @@ async function startServer() {
     }
     if (fs.existsSync(indexFile)) {
       res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
-      res.sendFile(indexFile);
+      const rawHtml = fs.readFileSync(indexFile, 'utf8');
+      res.type('html').send(injectRouteSeo(rawHtml, req.path));
     } else {
       res.status(500).send('Application build not found.');
     }

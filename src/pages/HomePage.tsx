@@ -688,16 +688,41 @@ export default function HomePage() {
   return (
     <>
       <PageSEO
-        title="Supreme Metrix — Digital Marketing & Lead Generation Agency India"
-        description="Performance marketing and lead generation agency in India & Delhi NCR. Affordable Meta Ads, Facebook and Instagram advertising, real estate enquiries, websites, and CRM systems."
+        title="Supreme Metrix — Meta Ads & Performance Marketing Agency India"
+        description="Specialist Meta Ads agency in India & Delhi NCR. Facebook & Instagram advertising, lead generation, high-converting websites, and CRM sales systems."
         path="/"
         schema={{
           '@context': 'https://schema.org',
-          '@type': 'WebPage',
-          name: 'Supreme Metrix — Digital Marketing & Lead Generation Agency India',
-          url: `${SITE_URL}/`,
-          description:
-            'Digital marketing agency in India and Delhi NCR offering Meta Ads management, affordable lead generation, real estate marketing, websites, and CRM sales systems.',
+          '@graph': [
+            {
+              '@type': 'WebPage',
+              name: 'Supreme Metrix — Meta Ads & Performance Marketing Agency India',
+              url: `${SITE_URL}/`,
+              description:
+                'Meta Ads agency in India and Delhi NCR offering Facebook & Instagram ads management, affordable lead generation, real estate marketing, websites, and CRM sales systems.',
+            },
+            {
+              '@type': 'FAQPage',
+              mainEntity: [
+                {
+                  '@type': 'Question',
+                  name: 'Why choose Supreme Metrix as your Meta Ads agency in India?',
+                  acceptedAnswer: {
+                    '@type': 'Answer',
+                    text: 'Supreme Metrix combines 3-second Reels & static creative testing, Meta Pixel + Conversion API tracking, dedicated landing pages, and WhatsApp CRM integration so Facebook and Instagram ad spend turns into qualified leads and online orders.',
+                  },
+                },
+                {
+                  '@type': 'Question',
+                  name: 'Do you run Meta Ads for real estate, D2C e-commerce, and service businesses?',
+                  acceptedAnswer: {
+                    '@type': 'Answer',
+                    text: 'Yes. We run specialized Meta Ads campaigns across Delhi NCR, Bengaluru, Mumbai, and pan-India for real estate developers, D2C consumer brands, weddings, live entertainment, private theatres, and B2B companies.',
+                  },
+                },
+              ],
+            },
+          ],
         }}
       />
 
@@ -708,7 +733,7 @@ export default function HomePage() {
             {/* Left Bold Typographic Stack (Unchanged Copy & Visual Direction) */}
             <div className="relative z-10 lg:col-span-6">
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8] sm:text-sm">
-                Supreme Metrix · Creative Performance Studio
+                Supreme Metrix · Meta Ads &amp; Performance Marketing Studio
               </p>
 
               <h1 className="type-hero mt-4 text-[#202431]">
@@ -749,8 +774,9 @@ export default function HomePage() {
               </p>
 
               <p className="type-body mt-4 max-w-xl text-[#596579]">
-                We bring creative thinking, audience understanding and performance marketing
-                together to help businesses attract the right customers.
+                We bring creative thinking, Meta Ads (Facebook &amp; Instagram), audience
+                understanding, and conversion systems together to help businesses attract the
+                right customers.
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
