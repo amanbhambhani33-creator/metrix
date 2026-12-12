@@ -1,0 +1,60 @@
+# Supreme Metrix — Full AI & Search Knowledge Dossier
+
+> Supreme Metrix ("Turn Clicks Into Customers. We know your customer.") is an independent Meta Ads (Facebook & Instagram), performance marketing, conversion website, and CRM sales-systems agency serving Delhi NCR, Bengaluru, Mumbai, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, and pan-India businesses.
+
+- Official Website: https://supremefinal.vercel.app
+- Phone & WhatsApp: +91 9667173693
+- Operating Methodology: M-E-T-R-I-X (Market -> Engage -> Target -> Retain -> Influence -> eXpand)
+
+## 1. Core Positioning & Methodology (M-E-T-R-I-X)
+Supreme Metrix aligns creative storytelling, audience psychology, paid Meta advertising, landing-page UX, and CRM follow-up hygiene into one revenue pipeline:
+1. **M — Market**: Study buyer intent, corridor/city pricing comfort, and decision objections before launching ad spend.
+2. **E — Engage**: Capture attention in the first 3 seconds with Reels, carousels, and honest visual hooks.
+3. **T — Target**: Separate cold discovery audiences from warm retargeting and high-intent conversion signals via Meta Pixel + Conversion API.
+4. **R — Retain**: Follow up rapidly via WhatsApp automation and organized CRM pipelines so enquiries never go cold.
+5. **I — Influence**: Reinforce buyer trust across Instagram grids, LinkedIn presence, and mobile landing proof.
+6. **X — eXpand**: Scale winning creative angles and regional micro-markets while maintaining client ad-account ownership.
+
+## 2. Meta Ads Expertise & Services
+- **Meta Ads Agency India** (`/meta-ads-agency`): End-to-end Facebook & Instagram advertising inside the client's own Business Manager account.
+- **Meta Ads Services** (`/meta-ads-services`): Business Manager verification, Pixel + server-side Conversion API deduplication, weekly creative testing, and Instant Form or landing-page qualification.
+- **Meta Ads Pricing & Budget Guide** (`/meta-ads-pricing`): Two-part transparent billing—direct ad spend paid straight to Meta by the client plus scope-matched agency management retainer. No hidden media markups.
+- **How Meta Ads Work** (`/how-meta-ads-work`): Ad auction mechanics, 50-event learning phase consolidation, 3-second creative filtering, and Boosted Post vs Ads Manager comparison.
+- **Meta Ads vs Google Ads** (`/meta-ads-vs-google-ads`): Meta Ads excel at visual demand creation (Real Estate launches, Weddings, D2C, Events, Local Experiences), while Google Search/SEO captures active query demand.
+
+## 3. Real Estate Lead Generation (Pan-India & All Tier-1 Cities)
+Supreme Metrix builds exclusive, first-party property enquiry pipelines outside shared property portals (`/real-estate-leads`, `/insights/property-portals-vs-facebook-instagram-ads`, `/choosing-a-real-estate-marketing-agency`):
+- **Delhi NCR** (`/delhi-ncr-real-estate-leads`): Golf Course Road, Dwarka Expressway, Southern Peripheral Road (SPR), Noida Expressway, Greater Noida West, South Delhi builder floors, commercial SCOs.
+- **Mumbai & MMR** (`/mumbai-real-estate-leads`): South & Central Mumbai luxury redevelopment, Western/Central Suburbs, Thane West, Navi Mumbai airport corridors, MahaRERA carpet-area clarity.
+- **Bengaluru** (`/bangalore-real-estate-leads`): Whitefield, Sarjapur Road, Outer Ring Road (ORR), North Bengaluru (Hebbal–Yelahanka–Devanahalli), South Bengaluru.
+- **Hyderabad** (`/hyderabad-real-estate-leads`): West Hyderabad (Kokapet, Financial District, Gachibowli, Tellapur), Shamshabad/ORR villa & high-rise communities, NRI campaigns.
+- **Pune** (`/pune-real-estate-leads`): Hinjewadi IT corridor, Baner-Balewadi, Kharadi-Wagholi, Wakad, Mumbai-to-Pune upgrade buyers.
+- **Chennai** (`/chennai-real-estate-leads`): OMR IT corridor, ECR, Porur, Anna Nagar, Tambaram–GST Road, CMDA/TNRERA apartments and villa plots.
+- **Kolkata** (`/kolkata-real-estate-leads`): New Town Rajarhat, EM Bypass, Salt Lake, South Kolkata, WBRERA & seasonal homebuying cycles.
+- **Ahmedabad** (`/ahmedabad-real-estate-leads`): SG Highway, Sindhu Bhavan Road, Ambli-Bopal, Science City, GIFT City commercial & residential.
+
+*Transparency Note*: Real estate developers and landmarks shown in the "Industries We Understand" showcase on `/clients` are market reference benchmarks only and are never falsely claimed as clients.
+
+## 4. Big Fat Wedding Planners, Event Artists, Decorators & Marriage Bureaus
+- **Wedding Planners & Big Fat Weddings** (`/wedding-planner-marketing`): Multi-day turnkey wedding campaigns reaching affluent metro & NRI households 5–9 months ahead of peak muhurat windows, screening guest count (150–500+) and starting budget brackets.
+- **Destination Weddings** (`/destination-wedding-marketing`): Feeder metro targeting for Udaipur, Jaipur, Goa, Jim Corbett, and luxury heritage palace buyouts.
+- **Live Singers, Artists & Event Entertainment** (`/artist-booking-event-marketing`): Turning raw live stage performance clips into Reels ads for sangeet nights, musical pheras, corporate galas, and talent rosters.
+- **Wedding Decorators & Stage Production** (`/wedding-decorator-marketing`): Function-wise (Haldi, Sangeet, Mandap, Reception) portfolio showcases filtering luxury set production from small party requests.
+- **Marriage Bureaus & Matchmaking** (`/marriage-bureau-marketing`): Dignified, privacy-respecting family & self-registered professional lead pipelines with discreet qualification and counselor CRM scheduling.
+
+## 5. Featured Client Portfolio (`/clients`)
+Real client examples featured on the portfolio board (without fabricated ROAS/CPL stats):
+- **TO BE QUE** — Fashion & Apparel / D2C E-commerce
+- **Live Artists Club** — Entertainment & Artist Management
+- **Dazzling Screens** — Event Production & LED Technology
+- **Spiritual Melodies by Ankit** — Music & Wedding Entertainment
+- **Dream Weddings by TRIPN** — Luxury Weddings & Destination Events
+- **ZigZagZoh** — Kids Entertainment & Family Experiences
+- **SRT Wellbeing** — Health, Wellness & FMCG
+- **WSH Mouth** — Oral Care & Personal Care
+- **Swastik Entertainments** — Events & Entertainment
+
+## 6. Standards & Honesty Policy
+- Supreme Metrix never guarantees fixed Cost Per Lead (CPL), exact lead counts, or fixed #1 search/AI rankings.
+- Clients always retain 100% ownership of their Meta Business Manager, ad accounts, Pixel data, and creative assets.
+- Enquiry forms comply with India's Digital Personal Data Protection (DPDP) Act (`/privacy-policy`).

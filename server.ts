@@ -3,6 +3,12 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import dotenv from 'dotenv';
+import {
+  applyBackendSeoMiddleware,
+  getSiteBase,
+  injectRouteSeo,
+  setSeoHtmlHeaders,
+} from './server-seo.mjs';
 
 dotenv.config();
 
@@ -130,73 +136,7 @@ async function startServer() {
     });
   });
 
-  app.get('/services/zoho-crm', (_req: Request, res: Response) => {
-    res.redirect(301, '/services/crm-sales-automation');
-  });
-
-  const routeMetaFile = path.resolve(__dirname, 'public', 'route-meta.json');
-  const distRouteMetaFile = path.resolve(__dirname, 'dist', 'route-meta.json');
-  let routeMeta: Record<string, { title: string; description: string }> = {};
-  try {
-    const activeMetaFile = fs.existsSync(routeMetaFile) ? routeMetaFile : distRouteMetaFile;
-    if (fs.existsSync(activeMetaFile)) {
-      routeMeta = JSON.parse(fs.readFileSync(activeMetaFile, 'utf8')) as Record<
-        string,
-        { title: string; description: string }
-      >;
-    }
-  } catch {
-    routeMeta = {};
-  }
-
-  function escapeHtmlAttr(str: string): string {
-    return str
-      .replace(/&/g, '&amp;')
-      .replace(/"/g, '&quot;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;');
-  }
-
-  function injectRouteSeo(html: string, reqPath: string): string {
-    const cleanPath = reqPath === '/' ? '/' : reqPath.replace(/\/+$/, '');
-    const meta = routeMeta[cleanPath];
-    if (!meta) return html;
-    const siteBase = (process.env.APP_URL || 'https://supremefinal.vercel.app').replace(/\/+$/, '');
-    const canonicalUrl = `${siteBase}${cleanPath}`;
-    const safeTitle = escapeHtmlAttr(meta.title);
-    const safeDesc = escapeHtmlAttr(meta.description);
-
-    return html
-      .replace(/<title>[\s\S]*?<\/title>/, `<title>${safeTitle}</title>`)
-      .replace(
-        /<meta\s+name="description"\s+content="[\s\S]*?"\s*\/>/,
-        `<meta name="description" content="${safeDesc}" />`
-      )
-      .replace(
-        /<link\s+rel="canonical"\s+href="[\s\S]*?"\s*\/>/,
-        `<link rel="canonical" href="${canonicalUrl}" />`
-      )
-      .replace(
-        /<meta\s+property="og:title"\s+content="[\s\S]*?"\s*\/>/,
-        `<meta property="og:title" content="${safeTitle}" />`
-      )
-      .replace(
-        /<meta\s+property="og:description"\s+content="[\s\S]*?"\s*\/>/,
-        `<meta property="og:description" content="${safeDesc}" />`
-      )
-      .replace(
-        /<meta\s+property="og:url"\s+content="[\s\S]*?"\s*\/>/,
-        `<meta property="og:url" content="${canonicalUrl}" />`
-      )
-      .replace(
-        /<meta\s+name="twitter:title"\s+content="[\s\S]*?"\s*\/>/,
-        `<meta name="twitter:title" content="${safeTitle}" />`
-      )
-      .replace(
-        /<meta\s+name="twitter:description"\s+content="[\s\S]*?"\s*\/>/,
-        `<meta name="twitter:description" content="${safeDesc}" />`
-      );
-  }
+  const routeMeta = applyBackendSeoMiddleware(app, __dirname);
 
   if (!isProduction) {
     const { createServer: createViteServer } = await import('vite');
@@ -224,12 +164,20 @@ async function startServer() {
           next();
           return;
         }
+        const siteBase = getSiteBase();
         const rawHtml = fs.readFileSync(rawIndexPath, 'utf8');
-        const transformed = await vite.transformIndexHtml(
-          req.originalUrl,
-          injectRouteSeo(rawHtml, urlPath)
+        const { html: seoHtml, isKnownRoute } = injectRouteSeo(
+          rawHtml,
+          urlPath,
+          routeMeta,
+          siteBase
         );
-        res.status(200).set({ 'Content-Type': 'text/html' }).end(transformed);
+        const transformed = await vite.transformIndexHtml(req.originalUrl, seoHtml);
+        setSeoHtmlHeaders(res, isKnownRoute, siteBase);
+        res
+          .status(isKnownRoute ? 200 : 404)
+          .set({ 'Content-Type': 'text/html' })
+          .end(transformed);
       } catch (err) {
         vite.ssrFixStacktrace(err as Error);
         next(err);
@@ -253,8 +201,16 @@ async function startServer() {
         return;
       }
       if (fs.existsSync(indexFile)) {
+        const siteBase = getSiteBase();
         const rawHtml = fs.readFileSync(indexFile, 'utf8');
-        res.type('html').send(injectRouteSeo(rawHtml, req.path));
+        const { html: seoHtml, isKnownRoute } = injectRouteSeo(
+          rawHtml,
+          req.path,
+          routeMeta,
+          siteBase
+        );
+        setSeoHtmlHeaders(res, isKnownRoute, siteBase);
+        res.status(isKnownRoute ? 200 : 404).type('html').send(seoHtml);
       } else {
         res.status(500).send('Application build not found.');
       }

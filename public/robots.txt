@@ -1,8 +1,10 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /api/
 
 User-agent: Google-Extended
 Allow: /
@@ -19,8 +21,20 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: Bingbot
+User-agent: ClaudeBot
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+
 Sitemap: https://supremefinal.vercel.app/sitemap.xml
-# AI Context Guide: https://supremefinal.vercel.app/llms.txt
+# AI Knowledge Summary: https://supremefinal.vercel.app/llms.txt
+# AI Full Knowledge Dossier: https://supremefinal.vercel.app/llms-full.txt
+# RSS Guide Feed: https://supremefinal.vercel.app/feed.xml
